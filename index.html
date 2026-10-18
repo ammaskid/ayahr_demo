@@ -620,12 +620,6 @@ footer a:hover{color:#9A7300}
   .brand small{display:none}
   .stats{gap:6px}.stat b{font-size:1.5rem}
 }
-@media (prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation-duration:.001s!important;animation-iteration-count:1!important;animation-delay:0s!important;transition-duration:.001s!important;scroll-behavior:auto!important}
-  .rv.pre{opacity:1;transform:none}
-  .script text{stroke-dashoffset:0;fill:var(--head)}
-  .script path{stroke-dashoffset:0}
-}
 </style>
 </head>
 <body>
@@ -1284,7 +1278,7 @@ footer a:hover{color:#9A7300}
 
 <script>
 (()=>{
-const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const RM=false; /* animations always on, as requested for the client demo */
 const FINE=matchMedia('(pointer:fine)').matches;
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const dpr=()=>Math.min(window.devicePixelRatio||1,2);
