@@ -28,6 +28,7 @@
 <meta name="twitter:description" content="Sistemas eléctricos de baja y media tensión, mantenimiento, estudios ETAP y estructuras metálicas en Perú.">
 <meta name="twitter:image" content="https://ayahrcorp.loomixstudios.in/img/og-image.jpg">
 <meta name="theme-color" content="#FFC20E">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ElectricalContractor","name":"AYAHR CORP S.A.C.","url":"https://ayahrcorp.loomixstudios.in/","logo":"https://ayahrcorp.loomixstudios.in/img/logo.png","image":"https://ayahrcorp.loomixstudios.in/img/og-image.jpg","email":"servicios@ayahrcorp.com","telephone":["+51948984301","+51977324379","+51970002928"],"address":{"@type":"PostalAddress","streetAddress":"Calle Guayabas N.° 382, Urb. Los Norteños","addressLocality":"Los Olivos","addressRegion":"Lima","addressCountry":"PE"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"13:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"14:00","closes":"18:00"}],"sameAs":["https://www.facebook.com/profile.php?id=61594067754145","https://www.instagram.com/ayahrcorp","https://www.linkedin.com/in/ayahr-corp-s-a-c-574a22431/"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,500..900&family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Nothing+You+Could+Do&display=swap">
@@ -96,7 +97,7 @@ svg.i{width:20px;height:20px;flex:none}
 .brand b{font-family:var(--display);font-weight:900;font-size:1.45rem;letter-spacing:-.02em;line-height:1;display:block;white-space:nowrap}
 .brand small{display:block;font-family:var(--mono);font-size:.66rem;font-weight:600;letter-spacing:.32em;color:var(--volt-2);margin-top:5px;white-space:nowrap}
 .links{display:flex;gap:2px;align-items:center;margin-right:auto}
-.links a{color:var(--head);text-decoration:none;font-weight:500;font-size:.95rem;padding:9px 16px;border-radius:999px;transition:background .25s,color .25s}
+.links a{white-space:nowrap;color:var(--head);text-decoration:none;font-weight:500;font-size:.95rem;padding:9px 14px;border-radius:999px;transition:background .25s,color .25s}
 .links a:hover{background:var(--surface-3)}
 .links a.on{background:var(--volt);font-weight:700}
 .nav .btn{padding:12px 20px;font-size:.92rem}
@@ -605,6 +606,76 @@ footer a:hover{color:#9A7300}
 @keyframes hbolt{0%{stroke-dashoffset:110}40%,70%{stroke-dashoffset:0}100%{stroke-dashoffset:-110}}
 @media (max-width:900px){.hbolt{left:auto;right:-6%;top:3%;width:58vw}}
 
+
+/* ===== v4: specialties, services photos, equipment grid, PPE, training, projects filter ===== */
+.sp-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:40px}
+.sp{position:relative;display:block;border-radius:22px;overflow:hidden;aspect-ratio:3/4.2;color:#fff;text-decoration:none;background:var(--head);box-shadow:var(--shadow-sm);isolation:isolate}
+.sp>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.1s cubic-bezier(.2,.8,.2,1);z-index:-2}
+.sp::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,19,32,.05) 25%,rgba(14,19,32,.92) 72%);z-index:-1}
+.sp:hover>img{transform:scale(1.07)}
+.sp-in{position:absolute;left:0;right:0;bottom:0;padding:22px 20px 20px}
+.sp-ic{width:46px;height:46px;border-radius:14px;background:var(--volt);color:var(--head);display:grid;place-items:center;margin-bottom:12px}
+.sp-ic svg{width:24px;height:24px}
+.sp h3{font-size:1.3rem;font-weight:900;letter-spacing:-.02em;line-height:1.08;color:#fff}
+.sp ul{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:5px;font-size:.86rem;line-height:1.35;color:#D9DDE4}
+.sp li{padding-left:14px;position:relative}.sp li::before{content:"";position:absolute;left:0;top:.5em;width:6px;height:6px;border-radius:50%;background:var(--volt)}
+.sp .go{display:inline-flex;align-items:center;gap:6px;margin-top:12px;font-weight:700;font-size:.86rem;color:var(--volt)}
+.sp .go svg{width:16px;height:16px;transition:transform .3s}.sp:hover .go svg{transform:translateX(4px)}
+.svc .sv-img{display:block;margin:-28px -24px 0;width:calc(100% + 48px);max-width:none;aspect-ratio:16/9;object-fit:cover;transition:transform .9s cubic-bezier(.2,.8,.2,1)}
+.svc{padding-top:28px}
+.svc .ic{margin-top:-34px;position:relative;z-index:1;box-shadow:0 0 0 4px var(--surface)}
+.svc .num{top:auto;bottom:22px}
+.eq-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:36px}
+.eqc{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:14px 14px 16px;display:flex;flex-direction:column;gap:4px;cursor:zoom-in;min-width:0;transition:transform .35s,box-shadow .35s}
+.eqc:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.eqc-pic{aspect-ratio:1;border-radius:12px;overflow:hidden;background:#fff;margin-bottom:8px}
+.eqc-pic img{width:100%;height:100%;object-fit:contain;transition:transform .6s}
+.eqc:hover .eqc-pic img{transform:scale(1.06)}
+.eqc .brand-t{font-family:var(--mono);font-size:.68rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#9A7300}
+.eqc h3{font-size:1.05rem;font-weight:900;letter-spacing:-.01em;color:var(--head);line-height:1.15}
+.eqc p{font-size:.84rem;color:var(--muted);line-height:1.4}
+.eqc .rent{margin-top:auto;align-self:flex-start;font-family:var(--mono);font-size:.62rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;background:var(--volt-soft);color:#8A6500;padding:4px 8px;border-radius:6px}
+.eqc p{margin-bottom:6px}
+.note-line{font-size:.82rem;color:var(--muted);margin-top:16px;text-align:center}
+.ppe-head{display:grid;grid-template-columns:1.1fr 1fr;gap:20px 48px;align-items:start}
+.ppe-head>*{min-width:0}
+.ppe-rail{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:28px 2px 8px;scrollbar-width:thin;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+.ppe{flex:0 0 clamp(170px,19%,230px);scroll-snap-align:start;border:1px solid var(--line);background:#fff;border-radius:16px;padding:10px;display:flex;flex-direction:column;gap:8px;cursor:zoom-in;text-align:left;transition:transform .3s,box-shadow .3s}
+.ppe:hover{transform:translateY(-4px);box-shadow:var(--shadow-sm)}
+.ppe-pic{display:block;aspect-ratio:4/5;border-radius:10px;overflow:hidden;background:#fff}
+.ppe-pic img{width:100%;height:100%;object-fit:contain}
+.ppe-t{font-weight:600;font-size:.84rem;line-height:1.3;color:var(--head)}
+.tr-photos{position:relative;aspect-ratio:1/1;max-width:520px;width:100%;margin-inline:auto}
+.tr-a{position:absolute;left:0;top:0;width:74%;height:74%;border-radius:24px;overflow:hidden;box-shadow:var(--shadow)}
+.tr-b{position:absolute;right:0;bottom:0;width:52%;aspect-ratio:1;border-radius:50%;overflow:hidden;border:7px solid var(--bg);box-shadow:var(--shadow)}
+.tr-photos img{width:100%;height:100%;object-fit:cover}
+.pfilters{display:flex;flex-wrap:wrap;gap:8px;margin-top:30px}
+.pf{border:1px solid var(--line-2);background:#fff;border-radius:999px;padding:9px 16px;font-weight:600;font-size:.88rem;cursor:pointer;transition:background .25s,border-color .25s}
+.pf:hover{border-color:var(--head)}
+.pf.on{background:var(--head);color:#fff;border-color:var(--head)}
+.masonry{margin-top:22px}
+.gi.pj>span{opacity:1;transform:none}
+.gi.pj::after{opacity:1}
+.gi.pj>span em{display:inline-block;font-style:normal;font-family:var(--mono);font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;background:var(--volt);color:var(--head);padding:2px 7px;border-radius:5px;margin-bottom:5px;font-weight:600}
+.gi.pj>span{display:flex;flex-direction:column;align-items:flex-start}
+.gi[hidden]{display:none!important}
+.gi.pop{animation:popin .5s cubic-bezier(.2,.8,.2,1) both}
+@keyframes popin{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:none}}
+.ci b.plain{font-family:var(--body);font-weight:600;font-size:.95rem}
+.socials{display:flex;flex-wrap:wrap;gap:8px}
+.socials a{display:inline-flex;align-items:center;gap:7px;padding:10px 14px;border-radius:999px;background:var(--head);color:#fff;text-decoration:none;font-weight:600;font-size:.86rem;transition:transform .25s}
+.socials a:hover{transform:translateY(-2px)}
+.socials svg{width:18px;height:18px}
+.f-soc{margin-top:12px}.f-soc a{padding:9px;width:38px;height:38px;justify-content:center}
+@media (max-width:1180px){.eq-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.sp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.sp{aspect-ratio:4/3.6}}
+@media (max-width:900px){.ppe-head{grid-template-columns:minmax(0,1fr)}.eq-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.ppe{flex-basis:44%}}
+@media (max-width:600px){
+  .sp-grid{grid-template-columns:minmax(0,1fr);gap:12px}.sp{aspect-ratio:4/3.4}
+  .eq-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.eqc{padding:10px 10px 12px;border-radius:14px}.eqc h3{font-size:.95rem}.eqc p{font-size:.78rem}
+  .ppe{flex-basis:58%}
+  .pfilters{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding:2px 16px 6px;scrollbar-width:none}.pfilters::-webkit-scrollbar{display:none}.pf{flex:none}
+  .socials a{flex:1 1 auto;justify-content:center}
+}
 /* reveal: only below-the-fold elements are hidden first; visible without JS */
 .rv{transition:opacity .85s cubic-bezier(.2,.8,.2,1),transform .85s cubic-bezier(.2,.8,.2,1)}
 .rv.pre{opacity:0;transform:translateY(36px)}
@@ -615,7 +686,7 @@ footer a:hover{color:#9A7300}
 @media (min-width:901px){.h1 .ln.y{white-space:nowrap}.stats{width:calc(100% + 110px);position:relative;z-index:3}}
 @media (max-width:1499px){.chip .ar{display:none}.chip{padding:16px 14px}}
 @media (max-width:1180px){
-  .links a{padding:9px 11px;font-size:.9rem}
+  .links a{padding:8px 9px;font-size:.86rem}
   .chips{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
 @media (max-width:1040px){
@@ -733,6 +804,11 @@ footer a:hover{color:#9A7300}
     <symbol id="i-heart" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></symbol>
     <symbol id="i-star" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></symbol>
     <symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M12 2.5l8 3v6c0 5-3.5 8.6-8 10-4.5-1.4-8-5-8-10v-6z"/><path d="M8.5 12l2.5 2.5 4.5-5" stroke-linecap="round"/></g></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+    <symbol id="i-fb" viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H7.9v3h2.6V21z"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor" stroke="none"/></g></symbol>
+    <symbol id="i-in" viewBox="0 0 24 24"><path fill="currentColor" d="M5 8.5h3V19H5zM6.5 4a1.75 1.75 0 1 1 0 3.5 1.75 1.75 0 0 1 0-3.5zM10.5 8.5h2.9v1.4c.4-.8 1.4-1.6 2.9-1.6 3.1 0 3.7 2 3.7 4.7V19h-3v-5.3c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V19h-2.7z"/></symbol>
     <symbol id="i-ring" viewBox="0 0 100 100"><circle cx="50" cy="50" r="47" fill="none" stroke="#E3E7ED" stroke-width="3"/><path d="M50 3a47 47 0 0 1 0 94" fill="none" stroke="#FFC20E" stroke-width="6" stroke-linecap="round"/></symbol>
   </defs>
 </svg>
@@ -753,11 +829,11 @@ footer a:hover{color:#9A7300}
     </a>
     <nav class="links" aria-label="Main">
       <a href="#about"><span data-l="en">About</span><span data-l="es">Nosotros</span></a>
+      <a href="#specialties"><span data-l="en">Specialties</span><span data-l="es">Especialidades</span></a>
       <a href="#services"><span data-l="en">Services</span><span data-l="es">Servicios</span></a>
-      <a href="#maintenance"><span data-l="en">Maintenance</span><span data-l="es">Mantenimiento</span></a>
-      <a href="#studies"><span data-l="en">Studies</span><span data-l="es">Estudios</span></a>
-      <a href="#equipment"><span data-l="en">Equipment</span><span data-l="es">Equipos</span></a>
       <a href="#projects"><span data-l="en">Projects</span><span data-l="es">Proyectos</span></a>
+      <a href="#equipment"><span data-l="en">Equipment</span><span data-l="es">Equipos</span></a>
+      <a href="#ppe"><span data-l="en">PPE rental</span><span data-l="es">Alquiler EPP</span></a>
     </nav>
     <a href="#contact" class="btn btn-y btn-quote"><svg><use href="#i-bolt"/></svg><span data-l="en">Request a quote</span><span data-l="es">Solicitar cotización</span><svg class="arr"><use href="#i-arrow"/></svg></a>
     <div class="lang" id="lang">
@@ -773,15 +849,15 @@ footer a:hover{color:#9A7300}
 <div class="drawer" id="drawer">
   <nav aria-label="Mobile">
     <a href="#about"><small>01</small><span data-l="en">About us</span><span data-l="es">Nosotros</span></a>
-    <a href="#services"><small>02</small><span data-l="en">Services</span><span data-l="es">Servicios</span></a>
-    <a href="#maintenance"><small>03</small><span data-l="en">Maintenance</span><span data-l="es">Mantenimiento</span></a>
-    <a href="#studies"><small>04</small><span data-l="en">Studies</span><span data-l="es">Estudios</span></a>
+    <a href="#specialties"><small>02</small><span data-l="en">Specialties</span><span data-l="es">Especialidades</span></a>
+    <a href="#services"><small>03</small><span data-l="en">Services</span><span data-l="es">Servicios</span></a>
+    <a href="#projects"><small>04</small><span data-l="en">Projects</span><span data-l="es">Proyectos</span></a>
     <a href="#equipment"><small>05</small><span data-l="en">Equipment</span><span data-l="es">Equipos</span></a>
-    <a href="#projects"><small>06</small><span data-l="en">Projects</span><span data-l="es">Proyectos</span></a>
+    <a href="#ppe"><small>06</small><span data-l="en">PPE rental</span><span data-l="es">Alquiler de EPP</span></a>
     <a href="#contact"><small>07</small><span data-l="en">Contact</span><span data-l="es">Contacto</span></a>
   </nav>
   <a href="#contact" class="btn btn-y" data-close><svg><use href="#i-bolt"/></svg><span data-l="en">Request a quote</span><span data-l="es">Solicitar cotización</span></a>
-  <div class="dm">servicios@ayahrcorp.com<br>+51 948 984 301<br>+51 956 412 430<br>+51 970 002 928</div>
+  <div class="dm">servicios@ayahrcorp.com<br>+51 948 984 301<br>+51 977 324 379<br>+51 970 002 928</div>
 </div>
 
 <main>
@@ -796,15 +872,15 @@ footer a:hover{color:#9A7300}
           <span data-l="en"><span class="ln"><span>Power</span></span><span class="ln"><span>systems</span></span><span class="ln"><span>built for a</span></span><span class="ln y"><span>stronger Perú.</span></span></span>
           <span data-l="es"><span class="ln"><span>Sistemas</span></span><span class="ln"><span>eléctricos</span></span><span class="ln"><span>para un Perú</span></span><span class="ln y"><span>más fuerte.</span></span></span>
         </h1>
-        <p class="lead"><span data-l="en">We design, install and supervise low- and medium-voltage electrical systems, and manufacture metal structures for industrial, commercial and public-sector projects — with quick response and solutions tailored to each client.</span><span data-l="es">Diseñamos, instalamos y supervisamos sistemas eléctricos de baja y media tensión, y fabricamos estructuras metálicas para proyectos industriales, comerciales y del sector público, con respuesta rápida y soluciones a la medida de cada cliente.</span></p>
+        <p class="lead"><span data-l="en">We design, install and supervise low- and medium-voltage electrical systems, carry out specialized electrical studies and fabricate metal-mechanical structures for the industrial, mining, commercial and energy sectors.</span><span data-l="es">Diseñamos, instalamos y supervisamos sistemas eléctricos de baja y media tensión, desarrollamos estudios eléctricos especializados y fabricamos estructuras metalmecánicas para los sectores industrial, minero, comercial y energético.</span></p>
         <div class="cta-row">
           <a href="#services" class="btn btn-y"><span data-l="en">Explore our services</span><span data-l="es">Conoce nuestros servicios</span><svg class="arr"><use href="#i-arrow"/></svg></a>
           <a href="https://wa.me/51948984301" target="_blank" rel="noopener" class="btn btn-o"><svg><use href="#i-wa"/></svg><span data-l="en">WhatsApp us</span><span data-l="es">Escríbenos por WhatsApp</span></a>
         </div>
         <div class="stats">
           <div class="stat"><span class="si"><svg><use href="#i-bolt"/></svg></span><div><b><span class="count" data-to="36">36</span><sup>kV</sup></b><span><span data-l="en">Medium-voltage installations, from 1 kV</span><span data-l="es">Instalaciones de media tensión, desde 1 kV</span></span></div></div>
-          <div class="stat"><span class="si"><svg><use href="#i-doc"/></svg></span><div><b><span class="count" data-to="7">7</span></b><span><span data-l="en">Types of electrical study modelled in ETAP</span><span data-l="es">Tipos de estudios eléctricos modelados en ETAP</span></span></div></div>
-          <div class="stat"><span class="si"><svg><use href="#i-bars"/></svg></span><div><b><span class="count" data-to="10">10</span></b><span><span data-l="en">Professional test instruments</span><span data-l="es">Equipos de prueba profesionales</span></span></div></div>
+          <div class="stat"><span class="si"><svg><use href="#i-doc"/></svg></span><div><b><span class="count" data-to="8">8</span></b><span><span data-l="en">Types of specialized electrical study</span><span data-l="es">Tipos de estudios eléctricos especializados</span></span></div></div>
+          <div class="stat"><span class="si"><svg><use href="#i-bars"/></svg></span><div><b><span class="count" data-to="15">15</span></b><span><span data-l="en">Specialized test instruments</span><span data-l="es">Equipos e instrumentos especializados</span></span></div></div>
         </div>
       </div>
       <div class="art-col">
@@ -817,7 +893,7 @@ footer a:hover{color:#9A7300}
             <div class="art-img"><img src="img/hero-art.jpg" alt="AYAHR CORP engineer in hard hat and safety vest in front of a substation in the Andes" fetchpriority="high"></div>
             <div class="sun" aria-hidden="true"></div>
             <canvas id="arcs" aria-hidden="true"></canvas>
-            <div class="hcard"><i><svg><use href="#i-bolt"/></svg></i><span><b><span data-l="en">Reliable<br>Electrical Solutions</span><span data-l="es">Soluciones eléctricas<br>confiables</span></b><small><span data-l="en">INDUSTRIAL · COMMERCIAL · PUBLIC</span><span data-l="es">INDUSTRIAL · COMERCIAL · PÚBLICO</span></small></span></div>
+            <div class="hcard"><i><svg><use href="#i-bolt"/></svg></i><span><b><span data-l="en">Reliable<br>Electrical Solutions</span><span data-l="es">Soluciones eléctricas<br>confiables</span></b><small><span data-l="en">INDUSTRY · MINING · ENERGY</span><span data-l="es">INDUSTRIA · MINERÍA · ENERGÍA</span></small></span></div>
             <div class="dots adots" aria-hidden="true"></div>
           </div>
         </div>
@@ -827,12 +903,12 @@ footer a:hover{color:#9A7300}
       </div>
     </div>
     <div class="chips" id="chips">
-      <a class="chip on" href="#installation"><svg class="ic"><use href="#i-plug"/></svg><span><span data-l="en">Electrical<br>Systems</span><span data-l="es">Sistemas<br>eléctricos</span></span><i class="ar"><svg><use href="#i-arrow"/></svg></i></a>
-      <a class="chip" href="#structures"><svg class="ic"><use href="#i-tower"/></svg><span><span data-l="en">Metal<br>Structures</span><span data-l="es">Estructuras<br>metálicas</span></span><i class="ar"><svg><use href="#i-arrow"/></svg></i></a>
-      <a class="chip" href="#maintenance"><svg class="ic"><use href="#i-wrench"/></svg><span><span data-l="en">Maintenance<br>Services</span><span data-l="es">Servicios de<br>mantenimiento</span></span><i class="ar"><svg><use href="#i-arrow"/></svg></i></a>
-      <a class="chip" href="#studies"><svg class="ic"><use href="#i-doc"/></svg><span><span data-l="en">Engineering<br>Studies</span><span data-l="es">Estudios de<br>ingeniería</span></span><i class="ar"><svg><use href="#i-arrow"/></svg></i></a>
-      <a class="chip" href="#installation"><svg class="ic"><use href="#i-helmet"/></svg><span><span data-l="en">Equipment<br>Supply</span><span data-l="es">Suministro de<br>equipos</span></span><i class="ar"><svg><use href="#i-arrow"/></svg></i></a>
-      <a class="chip" href="#services"><svg class="ic"><use href="#i-gear"/></svg><span><span data-l="en">Turnkey<br>Projects</span><span data-l="es">Proyectos<br>llave en mano</span></span><i class="ar"><svg><use href="#i-arrow"/></svg></i></a>
+      <a class="chip on" href="#installation"><svg class="ic"><use href="#i-plug"/></svg><span><span data-l="en">LV &amp; MV<br>installations</span><span data-l="es">Instalaciones<br>BT y MT</span></span><i class="ar"><svg><use href="#i-arrow"/></svg></i></a>
+      <a class="chip" href="#maintenance"><svg class="ic"><use href="#i-wrench"/></svg><span><span data-l="en">Electrical<br>maintenance</span><span data-l="es">Mantenimiento<br>eléctrico</span></span><i class="ar"><svg><use href="#i-arrow"/></svg></i></a>
+      <a class="chip" href="#studies"><svg class="ic"><use href="#i-doc"/></svg><span><span data-l="en">Electrical<br>studies</span><span data-l="es">Estudios<br>eléctricos</span></span><i class="ar"><svg><use href="#i-arrow"/></svg></i></a>
+      <a class="chip" href="#structures"><svg class="ic"><use href="#i-tower"/></svg><span><span data-l="en">Metal-mechanical<br>solutions</span><span data-l="es">Soluciones<br>metalmecánicas</span></span><i class="ar"><svg><use href="#i-arrow"/></svg></i></a>
+      <a class="chip" href="#ppe"><svg class="ic"><use href="#i-helmet"/></svg><span><span data-l="en">Equipment &amp;<br>PPE rental</span><span data-l="es">Alquiler de<br>equipos y EPP</span></span><i class="ar"><svg><use href="#i-arrow"/></svg></i></a>
+      <a class="chip" href="#training"><svg class="ic"><use href="#i-gear"/></svg><span><span data-l="en">Technical<br>training</span><span data-l="es">Capacitaciones<br>técnicas</span></span><i class="ar"><svg><use href="#i-arrow"/></svg></i></a>
     </div>
   </div>
 </section>
@@ -861,7 +937,8 @@ footer a:hover{color:#9A7300}
     <div class="rv">
       <span class="eyebrow"><span data-l="en">Who we are</span><span data-l="es">Quiénes somos</span></span>
       <h2 class="h2"><span data-l="en">Electrical engineering and <span class="hl">metalwork</span> under one roof.</span><span data-l="es">Ingeniería eléctrica y <span class="hl">metalmecánica</span> bajo un mismo techo.</span></h2>
-      <p class="lead"><span data-l="en">AYAHR CORP S.A.C. is a dynamic company specializing in integrated electrical engineering and metal-mechanical solutions. We stand out for our versatility, quick response and customized solutions tailored to each client.</span><span data-l="es">AYAHR CORP S.A.C. es una empresa dinámica especializada en soluciones integrales de ingeniería eléctrica y metalmecánica. Nos destacamos por nuestra versatilidad, rapidez de respuesta y soluciones personalizadas para cada cliente.</span></p>
+      <p class="lead"><span data-l="en">AYAHR CORP S.A.C. is a Peruvian company specializing in comprehensive electrical engineering solutions, electrical projects, maintenance of electrical installations and the fabrication of metal-mechanical structures. We complement our services with the rental of test equipment and PPE, and technical training for our clients’ personnel.</span><span data-l="es">AYAHR CORP S.A.C. es una empresa peruana especializada en soluciones integrales de ingeniería eléctrica, proyectos eléctricos, mantenimiento de instalaciones eléctricas y fabricación de estructuras metalmecánicas. Complementamos nuestra oferta con alquiler de equipos de prueba y de protección personal (EPP), y capacitaciones técnicas para el personal de nuestros clientes.</span></p>
+      <p style="margin-top:12px;color:var(--muted)"><span data-l="en">We stand out for our versatility, prompt response and commitment to quality, safety and operational reliability.</span><span data-l="es">Nos caracterizamos por nuestra versatilidad, respuesta ágil y compromiso con la calidad, la seguridad y la confiabilidad operativa.</span></p>
       <ul class="checks">
         <li><svg><use href="#i-check"/></svg><span data-l="en">Low- and medium-voltage projects</span><span data-l="es">Proyectos eléctricos en baja y media tensión</span></li>
         <li><svg><use href="#i-check"/></svg><span data-l="en">Electrical studies</span><span data-l="es">Estudios eléctricos</span></li>
@@ -869,8 +946,26 @@ footer a:hover{color:#9A7300}
         <li><svg><use href="#i-check"/></svg><span data-l="en">LV &amp; MV maintenance</span><span data-l="es">Mantenimiento en BT y MT</span></li>
         <li><svg><use href="#i-check"/></svg><span data-l="en">Specialized testing</span><span data-l="es">Pruebas especializadas</span></li>
         <li><svg><use href="#i-check"/></svg><span data-l="en">Metal structures</span><span data-l="es">Estructuras metálicas</span></li>
+        <li><svg><use href="#i-check"/></svg><span data-l="en">Equipment and PPE rental</span><span data-l="es">Alquiler de equipos y EPP</span></li>
+        <li><svg><use href="#i-check"/></svg><span data-l="en">Technical training</span><span data-l="es">Capacitaciones técnicas</span></li>
       </ul>
-      <div class="tags"><span class="tag"><span data-l="en">Industrial</span><span data-l="es">Industrial</span></span><span class="tag"><span data-l="en">Commercial</span><span data-l="es">Comercial</span></span><span class="tag"><span data-l="en">Mining</span><span data-l="es">Minería</span></span><span class="tag"><span data-l="en">Public sector</span><span data-l="es">Sector público</span></span></div>
+      <p class="mini-h" style="margin-top:26px"><span data-l="en">Sectors we serve</span><span data-l="es">Sectores que atendemos</span></p><div class="tags" style="margin-top:8px"><span class="tag"><span data-l="en">Industrial</span><span data-l="es">Industrial</span></span><span class="tag"><span data-l="en">Mining</span><span data-l="es">Minero</span></span><span class="tag"><span data-l="en">Commercial</span><span data-l="es">Comercial</span></span><span class="tag"><span data-l="en">Energy</span><span data-l="es">Energético</span></span><span class="tag"><span data-l="en">Business</span><span data-l="es">Empresarial</span></span><span class="tag"><span data-l="en">Construction &amp; contractors</span><span data-l="es">Constructoras y contratistas</span></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SPECIALTIES ============ -->
+<section class="section" id="specialties" style="padding-top:0">
+  <div class="wrap">
+    <div class="svc-head rv">
+      <div><span class="eyebrow"><span data-l="en">Our specialties</span><span data-l="es">Nuestras especialidades</span></span><h2 class="h2"><span data-l="en">Four specialties. <span class="hl">One</span> technical team.</span><span data-l="es">Cuatro especialidades. <span class="hl">Un</span> solo equipo técnico.</span></h2></div>
+      <p class="lead" style="max-width:44ch"><span data-l="en">Real work by our own technical staff, from the first drawing to commissioning and maintenance.</span><span data-l="es">Trabajo real de nuestro propio personal técnico, desde el primer plano hasta la puesta en servicio y el mantenimiento.</span></p>
+    </div>
+    <div class="sp-grid">
+      <a class="sp rv" href="#installation"><img src="img/r-street-mv.jpg" alt="" loading="lazy"><div class="sp-in"><span class="sp-ic"><svg><use href="#i-plug"/></svg></span><h3><span data-l="en">LV &amp; MV electrical installations</span><span data-l="es">Instalaciones eléctricas BT y MT</span></h3><ul><li><span data-l="en">Modular and compact switchgear (Air Set, SF6, GIS)</span><span data-l="es">Celdas modulares y compactas (Air Set, SF6, GIS)</span></li><li><span data-l="en">Distribution transformers, cables, joints and terminations</span><span data-l="es">Transformadores, cables, empalmes y terminales</span></li><li><span data-l="en">Main and distribution switchboards</span><span data-l="es">Tableros generales y de distribución</span></li></ul><span class="go"><span data-l="en">See details</span><span data-l="es">Ver detalle</span> <svg><use href="#i-arrow"/></svg></span></div></a>
+      <a class="sp rv" href="#maintenance"><img src="img/r-transformer-hotstick.jpg" alt="" loading="lazy"><div class="sp-in"><span class="sp-ic"><svg><use href="#i-wrench"/></svg></span><h3><span data-l="en">Electrical maintenance</span><span data-l="es">Mantenimiento eléctrico</span></h3><ul><li><span data-l="en">Predictive, preventive and corrective</span><span data-l="es">Predictivo, preventivo y correctivo</span></li><li><span data-l="en">Substations, transformers and switchboards</span><span data-l="es">Subestaciones, transformadores y tableros</span></li><li><span data-l="en">Thermography and specialized testing</span><span data-l="es">Termografía y pruebas especializadas</span></li></ul><span class="go"><span data-l="en">See details</span><span data-l="es">Ver detalle</span> <svg><use href="#i-arrow"/></svg></span></div></a>
+      <a class="sp rv" href="#studies"><img src="img/pq-meter.jpg" alt="" loading="lazy"><div class="sp-in"><span class="sp-ic"><svg><use href="#i-doc"/></svg></span><h3><span data-l="en">Electrical studies</span><span data-l="es">Estudios eléctricos</span></h3><ul><li><span data-l="en">Load flow, short circuit and protection coordination</span><span data-l="es">Flujo de carga, cortocircuito y coordinación de protecciones</span></li><li><span data-l="en">Arc flash, harmonics and power quality</span><span data-l="es">Arco eléctrico, armónicos y calidad de energía</span></li><li><span data-l="en">ETAP, DIALux EVO and CYMGRD</span><span data-l="es">ETAP, DIALux EVO y CYMGRD</span></li></ul><span class="go"><span data-l="en">See details</span><span data-l="es">Ver detalle</span> <svg><use href="#i-arrow"/></svg></span></div></a>
+      <a class="sp rv" href="#structures"><img src="img/r-welding-sparks.jpg" alt="" loading="lazy"><div class="sp-in"><span class="sp-ic"><svg><use href="#i-tower"/></svg></span><h3><span data-l="en">Metal-mechanical solutions</span><span data-l="es">Soluciones metalmecánicas</span></h3><ul><li><span data-l="en">Supports, poles and cable trays for electrical installations</span><span data-l="es">Soportes, postes y bandejas para instalaciones eléctricas</span></li><li><span data-l="en">Industrial buildings, platforms and walkways</span><span data-l="es">Naves industriales, plataformas y pasarelas</span></li><li><span data-l="en">Bases for transformers and heavy machinery</span><span data-l="es">Bases para transformadores y maquinaria pesada</span></li></ul><span class="go"><span data-l="en">See details</span><span data-l="es">Ver detalle</span> <svg><use href="#i-arrow"/></svg></span></div></a>
     </div>
   </div>
 </section>
@@ -879,16 +974,19 @@ footer a:hover{color:#9A7300}
 <section class="section alt" id="services">
   <div class="wrap">
     <div class="svc-head rv">
-      <div><span class="eyebrow"><span data-l="en">What we do</span><span data-l="es">Qué hacemos</span></span><h2 class="h2"><span data-l="en">Six services. <span class="y">One</span> trusted partner.</span><span data-l="es">Seis servicios. <span class="y">Un</span> solo aliado de confianza.</span></h2></div>
+      <div><span class="eyebrow"><span data-l="en">What we do</span><span data-l="es">Qué hacemos</span></span><h2 class="h2"><span data-l="en">Nine services. <span class="y">One</span> trusted partner.</span><span data-l="es">Nueve servicios. <span class="y">Un</span> solo aliado de confianza.</span></h2></div>
       <p class="lead" style="max-width:44ch"><span data-l="en">From the first drawing to commissioning and long-term maintenance, we cover the full life of your electrical installation.</span><span data-l="es">Desde el primer plano hasta la puesta en servicio y el mantenimiento, acompañamos todo el ciclo de vida de su instalación eléctrica.</span></p>
     </div>
     <div class="svc-grid">
-      <a class="svc rv" href="#installation"><span class="num">/01</span><span class="ic"><svg><use href="#i-plug"/></svg></span><h3><span data-l="en">Low- &amp; medium-voltage electrical projects</span><span data-l="es">Proyectos eléctricos en baja y media tensión</span></h3><p><span data-l="en">Complete systems from design and supply through execution and commissioning, from 1 kV to 36 kV.</span><span data-l="es">Sistemas completos desde el diseño y suministro hasta la ejecución y puesta en servicio, de 1 kV a 36 kV.</span></p><span class="go"><span data-l="en">See installations</span><span data-l="es">Ver instalaciones</span> <svg><use href="#i-arrow"/></svg></span><i class="bar"></i></a>
-      <a class="svc rv" href="#studies"><span class="num">/02</span><span class="ic"><svg><use href="#i-doc"/></svg></span><h3><span data-l="en">Electrical studies</span><span data-l="es">Estudios eléctricos</span></h3><p><span data-l="en">Load flow, short circuit, protection coordination, arc flash and more, modelled in ETAP. Lighting studies in DIALux evo.</span><span data-l="es">Flujo de carga, cortocircuito, coordinación de protecciones, arco eléctrico y más, modelados en ETAP. Estudios de iluminación en DIALux evo.</span></p><span class="go"><span data-l="en">See studies</span><span data-l="es">Ver estudios</span> <svg><use href="#i-arrow"/></svg></span><i class="bar"></i></a>
-      <a class="svc rv" href="#installation"><span class="num">/03</span><span class="ic"><svg><use href="#i-wrench"/></svg></span><h3><span data-l="en">Installation &amp; assembly of electrical equipment</span><span data-l="es">Instalación y montaje de equipos eléctricos</span></h3><p><span data-l="en">Switchboards, UPS systems, drives, capacitor banks, lightning arresters and protection systems.</span><span data-l="es">Tableros, UPS, variadores, bancos de condensadores, pararrayos y sistemas de protección.</span></p><span class="go"><span data-l="en">See installations</span><span data-l="es">Ver instalaciones</span> <svg><use href="#i-arrow"/></svg></span><i class="bar"></i></a>
-      <a class="svc rv" href="#maintenance"><span class="num">/04</span><span class="ic"><svg><use href="#i-cog"/></svg></span><h3><span data-l="en">LV &amp; MV electrical maintenance</span><span data-l="es">Mantenimiento eléctrico en BT y MT</span></h3><p><span data-l="en">Predictive, preventive and corrective programs that keep your systems safe, efficient and running.</span><span data-l="es">Programas predictivos, preventivos y correctivos para que sus sistemas operen de forma segura, eficiente y continua.</span></p><span class="go"><span data-l="en">See maintenance</span><span data-l="es">Ver mantenimiento</span> <svg><use href="#i-arrow"/></svg></span><i class="bar"></i></a>
-      <a class="svc rv" href="#equipment"><span class="num">/05</span><span class="ic"><svg><use href="#i-gauge"/></svg></span><h3><span data-l="en">Specialized testing</span><span data-l="es">Pruebas especializadas</span></h3><p><span data-l="en">VLF, tan δ, partial discharge, thermography, power quality, insulation and grounding measurements.</span><span data-l="es">VLF, tan δ, descargas parciales, termografía, calidad de energía, aislamiento y puesta a tierra.</span></p><span class="go"><span data-l="en">See our equipment</span><span data-l="es">Ver nuestros equipos</span> <svg><use href="#i-arrow"/></svg></span><i class="bar"></i></a>
-      <a class="svc rv" href="#structures"><span class="num">/06</span><span class="ic"><svg><use href="#i-tower"/></svg></span><h3><span data-l="en">Fabrication &amp; installation of metal structures</span><span data-l="es">Fabricación e instalación de estructuras metálicas</span></h3><p><span data-l="en">Electrical supports, poles, cable trays, sheds, canopies, platforms and gates with certified materials.</span><span data-l="es">Soportes eléctricos, postes, bandejas, naves, coberturas, plataformas y portones con materiales certificados.</span></p><span class="go"><span data-l="en">See structures</span><span data-l="es">Ver estructuras</span> <svg><use href="#i-arrow"/></svg></span><i class="bar"></i></a>
+      <a class="svc rv" href="#installation"><img class="sv-img" src="img/r-street-mv.jpg" alt="" loading="lazy"><span class="num">/01</span><span class="ic"><svg><use href="#i-plug"/></svg></span><h3><span data-l="en">LV &amp; MV electrical engineering and projects</span><span data-l="es">Ingeniería y proyectos eléctricos BT y MT</span></h3><p><span data-l="en">From design and supply to installation, execution and commissioning.</span><span data-l="es">Desde el diseño y suministro hasta la instalación, ejecución y puesta en marcha.</span></p><span class="go"><span data-l="en">See more</span><span data-l="es">Ver más</span> <svg><use href="#i-arrow"/></svg></span><i class="bar"></i></a>
+      <a class="svc rv" href="#maintenance"><img class="sv-img" src="img/r-transformer-hotstick.jpg" alt="" loading="lazy"><span class="num">/02</span><span class="ic"><svg><use href="#i-cog"/></svg></span><h3><span data-l="en">Comprehensive electrical maintenance</span><span data-l="es">Mantenimiento eléctrico integral</span></h3><p><span data-l="en">Predictive, preventive and corrective maintenance for safety and operational continuity.</span><span data-l="es">Mantenimiento predictivo, preventivo y correctivo para la seguridad y continuidad operativa.</span></p><span class="go"><span data-l="en">See more</span><span data-l="es">Ver más</span> <svg><use href="#i-arrow"/></svg></span><i class="bar"></i></a>
+      <a class="svc rv" href="#power-quality"><img class="sv-img" src="img/pq-meter.jpg" alt="" loading="lazy"><span class="num">/03</span><span class="ic"><svg><use href="#i-wave"/></svg></span><h3><span data-l="en">Power quality studies</span><span data-l="es">Estudios de calidad de energía</span></h3><p><span data-l="en">Harmonics, flicker, imbalance and power factor under NTCSE, IEEE 519 and IEC 61000.</span><span data-l="es">Armónicos, flicker, desbalance y factor de potencia según NTCSE, IEEE 519 e IEC 61000.</span></p><span class="go"><span data-l="en">See more</span><span data-l="es">Ver más</span> <svg><use href="#i-arrow"/></svg></span><i class="bar"></i></a>
+      <a class="svc rv" href="#studies"><img class="sv-img" src="img/r-etap-diagram.jpg" alt="" loading="lazy"><span class="num">/04</span><span class="ic"><svg><use href="#i-doc"/></svg></span><h3><span data-l="en">Specialized electrical studies</span><span data-l="es">Estudios eléctricos especializados</span></h3><p><span data-l="en">Load flow, short circuit, protection coordination, arc flash and lighting with ETAP and DIALux EVO.</span><span data-l="es">Flujo de carga, cortocircuito, coordinación de protecciones, arco eléctrico e iluminación con ETAP y DIALux EVO.</span></p><span class="go"><span data-l="en">See more</span><span data-l="es">Ver más</span> <svg><use href="#i-arrow"/></svg></span><i class="bar"></i></a>
+      <a class="svc rv" href="#thermography"><img class="sv-img" src="img/thermo-panel.jpg" alt="" loading="lazy"><span class="num">/05</span><span class="ic"><svg><use href="#i-thermo"/></svg></span><h3><span data-l="en">Thermographic analysis</span><span data-l="es">Análisis termográfico</span></h3><p><span data-l="en">Non-invasive infrared inspections to find hot spots before they become failures. CAT II – ITC certified.</span><span data-l="es">Inspecciones infrarrojas no invasivas para detectar puntos calientes antes de que sean fallas. Certificado CAT II – ITC.</span></p><span class="go"><span data-l="en">See more</span><span data-l="es">Ver más</span> <svg><use href="#i-arrow"/></svg></span><i class="bar"></i></a>
+      <a class="svc rv" href="#grounding"><img class="sv-img" src="img/r-grounding-test.jpg" alt="" loading="lazy"><span class="num">/06</span><span class="ic"><svg><use href="#i-gauge"/></svg></span><h3><span data-l="en">Protection and grounding systems</span><span data-l="es">Sistemas de protección y puesta a tierra</span></h3><p><span data-l="en">Diagnosis, design, measurement and maintenance with the Wenner and Schlumberger methods.</span><span data-l="es">Diagnóstico, diseño, medición y mantenimiento con los métodos Wenner y Schlumberger.</span></p><span class="go"><span data-l="en">See more</span><span data-l="es">Ver más</span> <svg><use href="#i-arrow"/></svg></span><i class="bar"></i></a>
+      <a class="svc rv" href="#structures"><img class="sv-img" src="img/r-welding-sparks.jpg" alt="" loading="lazy"><span class="num">/07</span><span class="ic"><svg><use href="#i-tower"/></svg></span><h3><span data-l="en">Fabrication and installation of metal structures</span><span data-l="es">Fabricación e instalación de estructuras metálicas</span></h3><p><span data-l="en">Metal-mechanical structures for electrical, industrial, commercial and mining projects.</span><span data-l="es">Estructuras metalmecánicas para proyectos eléctricos, industriales, comerciales y mineros.</span></p><span class="go"><span data-l="en">See more</span><span data-l="es">Ver más</span> <svg><use href="#i-arrow"/></svg></span><i class="bar"></i></a>
+      <a class="svc rv" href="#ppe"><img class="sv-img" src="img/r-team-b.jpg" alt="" loading="lazy"><span class="num">/08</span><span class="ic"><svg><use href="#i-helmet"/></svg></span><h3><span data-l="en">Test equipment and PPE rental</span><span data-l="es">Alquiler de equipos de prueba y EPP</span></h3><p><span data-l="en">Our test instruments, plus arc-flash suits, insulating gloves, face protection and more, on request.</span><span data-l="es">Nuestros equipos de prueba, además de trajes contra arco eléctrico, guantes dieléctricos, protección facial y más, según requerimiento.</span></p><span class="go"><span data-l="en">See more</span><span data-l="es">Ver más</span> <svg><use href="#i-arrow"/></svg></span><i class="bar"></i></a>
+      <a class="svc rv" href="#training"><img class="sv-img" src="img/training.jpg" alt="" loading="lazy"><span class="num">/09</span><span class="ic"><svg><use href="#i-users"/></svg></span><h3><span data-l="en">Specialized technical training</span><span data-l="es">Capacitaciones técnicas especializadas</span></h3><p><span data-l="en">Hands-on training for your staff on electrical equipment and specialized instruments.</span><span data-l="es">Capacitación práctica para su personal en equipos eléctricos e instrumentos especializados.</span></p><span class="go"><span data-l="en">See more</span><span data-l="es">Ver más</span> <svg><use href="#i-arrow"/></svg></span><i class="bar"></i></a>
     </div>
   </div>
 </section>
@@ -936,7 +1034,7 @@ footer a:hover{color:#9A7300}
         <div class="objective anim"><b><span data-l="en">Objective</span><span data-l="es">Objetivo</span></b><span data-l="en">Preserve the service life of critical equipment through scheduled interventions.</span><span data-l="es">Preservar la vida útil de los equipos críticos mediante intervenciones programadas.</span></div>
         <div class="lists anim">
           <div><h4><span data-l="en">Activities performed</span><span data-l="es">Actividades realizadas</span></h4><ul class="bul">
-            <li><span data-l="en">Comprehensive cleaning</span><span data-l="es">Limpieza integral</span></li><li><span data-l="en">Connection retightening</span><span data-l="es">Reajuste de conexiones</span></li><li><span data-l="en">Review of protection settings and operation</span><span data-l="es">Revisión de ajustes y funcionamiento de protecciones</span></li><li><span data-l="en">Insulation resistance measurement</span><span data-l="es">Medición de resistencia de aislamiento</span></li><li><span data-l="en">Lubrication of breakers and disconnectors</span><span data-l="es">Lubricación de interruptores y seccionadores</span></li><li><span data-l="en">Protection selectivity and coordination checks</span><span data-l="es">Verificación de selectividad y coordinación de protecciones</span></li><li><span data-l="en">Grounding pit treatment</span><span data-l="es">Tratamiento de pozos a tierra</span></li></ul></div>
+            <li><span data-l="en">Comprehensive cleaning</span><span data-l="es">Limpieza integral</span></li><li><span data-l="en">Connection retightening</span><span data-l="es">Reajuste de conexiones</span></li><li><span data-l="en">Review of protection settings and operation</span><span data-l="es">Revisión de ajustes y funcionamiento de protecciones</span></li><li><span data-l="en">Insulation resistance measurement</span><span data-l="es">Medición de resistencia de aislamiento</span></li><li><span data-l="en">Lubrication of breakers and disconnectors</span><span data-l="es">Lubricación de interruptores y seccionadores</span></li><li><span data-l="en">Protection selectivity and coordination checks</span><span data-l="es">Verificación de selectividad y coordinación de protecciones</span></li><li><span data-l="en">Grounding pit treatment</span><span data-l="es">Tratamiento de pozos a tierra</span></li><li><span data-l="en">Transformer turns-ratio and winding-resistance tests</span><span data-l="es">Pruebas de relación de transformación y resistencia de devanados</span></li></ul></div>
           <div><h4><span data-l="en">Measurements</span><span data-l="es">Mediciones</span></h4><ul class="bul">
             <li><span data-l="en">Insulation resistance</span><span data-l="es">Resistencia de aislamiento</span></li><li><span data-l="en">Grounding resistance</span><span data-l="es">Resistencia de puesta a tierra</span></li><li><span data-l="en">Breaker opening and closing time</span><span data-l="es">Tiempo de apertura y cierre de interruptores</span></li><li><span data-l="en">Transformation ratio</span><span data-l="es">Relación de transformación</span></li><li><span data-l="en">Winding resistance</span><span data-l="es">Resistencia de devanados</span></li><li><span data-l="en">Saturation curve</span><span data-l="es">Curva de saturación</span></li></ul></div>
         </div>
@@ -955,7 +1053,7 @@ footer a:hover{color:#9A7300}
         <div class="objective anim"><b><span data-l="en">Objective</span><span data-l="es">Objetivo</span></b><span data-l="en">Correct defects or failures detected during operation or reported by the client.</span><span data-l="es">Corregir defectos o fallos detectados durante la operación o por solicitud del cliente.</span></div>
         <div class="lists anim">
           <div><h4><span data-l="en">Activities performed</span><span data-l="es">Actividades realizadas</span></h4><ul class="bul">
-            <li><span data-l="en">Replacement of breakers, contactors and residual-current devices</span><span data-l="es">Reemplazo de interruptores, contactores y diferenciales</span></li><li><span data-l="en">Repair of cable joints and branches in LV and MV</span><span data-l="es">Reparación de empalmes y derivaciones en BT y MT</span></li><li><span data-l="en">Substation interventions to locate hot spots</span><span data-l="es">Intervenciones en subestaciones con detección de puntos calientes</span></li><li><span data-l="en">Restoration of lighting or circuits in critical areas</span><span data-l="es">Restitución de alumbrado o circuitos en zonas críticas</span></li></ul></div>
+            <li><span data-l="en">Replacement of breakers, contactors and residual-current devices</span><span data-l="es">Reemplazo de interruptores, contactores y diferenciales</span></li><li><span data-l="en">Repair of cable joints and branches in LV and MV</span><span data-l="es">Reparación de empalmes y derivaciones en BT y MT</span></li><li><span data-l="en">Substation interventions to locate hot spots</span><span data-l="es">Intervenciones en subestaciones con detección de puntos calientes</span></li><li><span data-l="en">Restoration of lighting or circuits in critical areas</span><span data-l="es">Restitución de alumbrado o circuitos en zonas críticas</span></li><li><span data-l="en">Troubleshooting faults in switchboards, transformers and electrical equipment</span><span data-l="es">Atención de fallas en tableros, transformadores y equipos eléctricos</span></li></ul></div>
           <div><h4><span data-l="en">Equipment we service</span><span data-l="es">Equipos que atendemos</span></h4><ul class="bul">
             <li><span data-l="en">Compact substations</span><span data-l="es">Subestaciones compactas</span></li><li><span data-l="en">Distribution transformers</span><span data-l="es">Transformadores de distribución</span></li><li><span data-l="en">Grounding systems</span><span data-l="es">Sistemas de puesta a tierra</span></li><li><span data-l="en">Motor control centers (MCC)</span><span data-l="es">Centros de control de motores (CCM)</span></li><li><span data-l="en">Drives, UPS and capacitor banks</span><span data-l="es">Variadores de frecuencia, UPS y bancos de condensadores</span></li><li><span data-l="en">Industrial and emergency lighting</span><span data-l="es">Alumbrado industrial y de emergencia</span></li><li><span data-l="en">Transformer dielectric oil treatment</span><span data-l="es">Tratamiento de aceite dieléctrico de transformadores</span></li></ul></div>
         </div>
@@ -1027,11 +1125,11 @@ footer a:hover{color:#9A7300}
       <p class="lead"><span data-l="en">A non-invasive inspection with infrared cameras that shows the surface temperature of electrical and mechanical components in LV and MV systems, revealing overloads, wear, poor contacts and incipient failures before they turn critical.</span><span data-l="es">Técnica de inspección no invasiva con cámaras infrarrojas que muestra la temperatura superficial de componentes eléctricos y mecánicos en sistemas de baja y media tensión, para identificar sobrecargas, desgaste, malos contactos o fallas incipientes antes de que provoquen un evento crítico.</span></p>
       <div class="lists">
         <div><h4><span data-l="en">Systems we inspect</span><span data-l="es">Sistemas que inspeccionamos</span></h4><ul class="bul">
-          <li><span data-l="en">LV and MV switchboards</span><span data-l="es">Tableros eléctricos de BT y MT</span></li><li><span data-l="en">Busbars, fuses, breakers and contactors</span><span data-l="es">Barras, fusibles, interruptores y contactores</span></li><li><span data-l="en">Transformers, disconnectors and cable joints</span><span data-l="es">Transformadores, seccionadores y empalmes</span></li><li><span data-l="en">Switchgear, switches and blades</span><span data-l="es">Celdas, interruptores y cuchillas</span></li><li><span data-l="en">Motors, generators, UPS and drives</span><span data-l="es">Motores, generadores, UPS y variadores</span></li></ul></div>
+          <li><span data-l="en">LV and MV switchboards</span><span data-l="es">Tableros eléctricos de BT y MT</span></li><li><span data-l="en">Busbars, fuses, breakers and contactors</span><span data-l="es">Barras, fusibles, interruptores y contactores</span></li><li><span data-l="en">Transformers, disconnectors and cable joints</span><span data-l="es">Transformadores, seccionadores y empalmes</span></li><li><span data-l="en">Electrical switchgear and switches</span><span data-l="es">Celdas eléctricas e interruptores</span></li><li><span data-l="en">Motors, generators, UPS and drives</span><span data-l="es">Motores, generadores, UPS y variadores</span></li></ul></div>
         <div><h4><span data-l="en">What we detect</span><span data-l="es">Qué detectamos</span></h4><ul class="bul">
           <li><span data-l="en">Loose or oxidized connections</span><span data-l="es">Conexiones flojas u oxidadas</span></li><li><span data-l="en">Unbalanced loads or overloads</span><span data-l="es">Cargas desequilibradas o sobrecargas</span></li><li><span data-l="en">Faulty protective devices</span><span data-l="es">Dispositivos de protección defectuosos</span></li><li><span data-l="en">Degraded thermal insulation</span><span data-l="es">Aislamiento térmico degradado</span></li><li><span data-l="en">Incipient motor and bearing failures</span><span data-l="es">Fallas incipientes en motores y rodamientos</span></li><li><span data-l="en">Heating from harmonics or wrong sizing</span><span data-l="es">Calentamiento por armónicos o mal dimensionamiento</span></li></ul></div>
       </div>
-      <div class="cert"><i><svg><use href="#i-badge"/></svg></i><div><b><span data-l="en">Certified thermographers</span><span data-l="es">Termografistas certificados</span></b><small><span data-l="en">Our personnel are certified CAT II · ITC</span><span data-l="es">Nuestro personal está certificado CAT II · ITC</span></small></div></div>
+      <div class="cert"><i><svg><use href="#i-badge"/></svg></i><div><b><span data-l="en">Certified thermographers</span><span data-l="es">Termografistas certificados</span></b><small><span data-l="en">CAT II – ITC certified</span><span data-l="es">Certificado CAT II – ITC</span></small></div></div>
     </div>
   </div>
 </section>
@@ -1051,12 +1149,13 @@ footer a:hover{color:#9A7300}
         <div class="meter"><i data-v="1"></i></div>
         <div class="meter-scale"><span>1 kV</span><span>12 kV</span><span>24 kV</span><span>36 kV</span></div>
         <ul class="bul">
-          <li><span data-l="en">Routing and installation of MV cables (XLPE, EPR, ACSR)</span><span data-l="es">Canalización e instalación de cables MT (XLPE, EPR, ACSR)</span></li>
-          <li><span data-l="en">Cold-shrink and heat-shrink joints and terminations</span><span data-l="es">Empalmes y terminales (fríos o termocontraíbles)</span></li>
-          <li><span data-l="en">Lightning arresters, disconnectors and protection systems</span><span data-l="es">Instalación de pararrayos, seccionadores y sistemas de protección</span></li>
-          <li><span data-l="en">Electrical tests: VLF, tan δ, insulation resistance, continuity</span><span data-l="es">Pruebas eléctricas (VLF, tan δ, resistencia de aislamiento, continuidad)</span></li>
-          <li><span data-l="en">Coordination with the utility, including technical files</span><span data-l="es">Coordinación con empresa concesionaria (elaboración de expedientes técnicos)</span></li>
-          <li><span data-l="en">Preparation of drawings</span><span data-l="es">Elaboración de planos</span></li>
+          <li><span data-l="en">Installation of modular and compact switchgear (Air Set, SF6 and GIS-type)</span><span data-l="es">Instalación de celdas modulares y compactas (Air Set, SF6 y tipo GIS)</span></li>
+          <li><span data-l="en">Assembly and connection of distribution transformers</span><span data-l="es">Montaje y conexionado de transformadores de distribución</span></li>
+          <li><span data-l="en">Routing and installation of MV cables</span><span data-l="es">Canalización e instalación de cables de media tensión</span></li>
+          <li><span data-l="en">Cable joints and terminations</span><span data-l="es">Ejecución de empalmes y terminales</span></li>
+          <li><span data-l="en">Surge arresters, disconnect switches and protection systems</span><span data-l="es">Instalación de pararrayos, seccionadores y sistemas de protección</span></li>
+          <li><span data-l="en">Specialized electrical testing</span><span data-l="es">Pruebas eléctricas especializadas</span></li>
+          <li><span data-l="en">Technical documentation and electrical drawings</span><span data-l="es">Elaboración de expedientes técnicos y planos eléctricos</span></li>
         </ul>
       </div>
       <div class="vcard rv">
@@ -1066,12 +1165,12 @@ footer a:hover{color:#9A7300}
         <div class="meter-scale"><span>0</span><span>220 V</span><span>440 V</span><span>1 kV</span></div>
         <ul class="bul">
           <li><span data-l="en">Main and distribution switchboards</span><span data-l="es">Instalación de tableros generales y de distribución</span></li>
-          <li><span data-l="en">Cable routing with trays, conduit, trunking and ducts</span><span data-l="es">Canalización con bandejas, tuberías, canaletas y ductos eléctricos</span></li>
-          <li><span data-l="en">Conductors, lighting systems, outlets and motors</span><span data-l="es">Instalación de conductores, iluminación, tomacorrientes y motores</span></li>
-          <li><span data-l="en">UPS systems, drives and capacitor banks</span><span data-l="es">Montaje de UPS, variadores y bancos de condensadores</span></li>
-          <li><span data-l="en">Grounding</span><span data-l="es">Puesta a tierra</span></li>
-          <li><span data-l="en">Integration with control, automation and protection systems</span><span data-l="es">Integración con sistemas de control, automatización y protección</span></li>
-          <li><span data-l="en">Preparation of drawings</span><span data-l="es">Elaboración de planos</span></li>
+          <li><span data-l="en">Cable routing with trays, conduit and trunking</span><span data-l="es">Canalización mediante bandejas, tuberías conduit y canaletas</span></li>
+          <li><span data-l="en">Conductors and lighting systems</span><span data-l="es">Instalación de conductores y sistemas de alumbrado</span></li>
+          <li><span data-l="en">Power outlets and motor power supplies</span><span data-l="es">Instalación de tomacorrientes y alimentación de motores</span></li>
+          <li><span data-l="en">UPS systems, variable-frequency drives and capacitor banks</span><span data-l="es">Montaje de UPS, variadores y bancos de condensadores</span></li>
+          <li><span data-l="en">Grounding systems</span><span data-l="es">Implementación de sistemas de puesta a tierra</span></li>
+          <li><span data-l="en">Integration of control, automation and protection systems</span><span data-l="es">Integración de sistemas de control, automatización y protección</span></li>
         </ul>
       </div>
     </div>
@@ -1205,57 +1304,114 @@ footer a:hover{color:#9A7300}
   </div>
 </section>
 
-<!-- ============ EQUIPMENT ============ -->
-<section class="section alt" id="equipment">
+<!-- ============ PROJECTS ============ -->
+<section class="section alt" id="projects">
   <div class="wrap">
-    <div class="eq-head rv">
-      <div><span class="eyebrow"><span data-l="en">Our equipment</span><span data-l="es">Nuestros equipos</span></span><h2 class="h2"><span data-l="en">Instruments that <span class="hl">measure</span> what matters.</span><span data-l="es">Contamos con los <span class="hl">siguientes</span> equipos.</span></h2></div>
-      <div class="eq-nav"><button type="button" id="eq-prev" aria-label="Previous"><svg><use href="#i-left"/></svg></button><button type="button" id="eq-next" aria-label="Next"><svg><use href="#i-right"/></svg></button></div>
+    <div class="svc-head rv">
+      <div><span class="eyebrow"><span data-l="en">Completed projects</span><span data-l="es">Proyectos ejecutados</span></span><h2 class="h2"><span data-l="en">Our work, <span class="hl">in the field</span>.</span><span data-l="es">Nuestros trabajos, <span class="hl">en campo</span>.</span></h2></div>
+      <p class="lead" style="max-width:44ch"><span data-l="en">Real photos of our technical staff on site. Filter by specialty and tap any photo to see it full size.</span><span data-l="es">Fotografías reales de nuestro personal técnico en obra. Filtre por especialidad y toque cualquier foto para verla en grande.</span></p>
     </div>
-    <div class="rail" id="rail">
-      <article class="eq"><div class="pic"><svg><use href="#i-ring"/></svg><div><img src="img/eq-megger-vlf.jpg" alt="Megger VLF test set" loading="lazy" draggable="false"></div></div><span class="brand-t">Megger</span><h3>SIN 62 VLF</h3><p><span data-l="en">Very-low-frequency testing on medium- and high-voltage cables to detect insulation faults, with fast, accurate results and minimal risk of cable damage.</span><span data-l="es">Pruebas de muy baja frecuencia en cables de media y alta tensión para detectar fallas de aislamiento, con resultados rápidos y precisos y mínimo riesgo de dañar el cable.</span></p><div class="specs"><span>VLF</span><span><span data-l="en">MV / HV cables</span><span data-l="es">Cables MT / AT</span></span></div></article>
-      <article class="eq"><div class="pic"><svg><use href="#i-ring"/></svg><div><img src="img/eq-cpc100.jpg" alt="OMICRON CPC 100" loading="lazy" draggable="false"></div></div><span class="brand-t">OMICRON</span><h3>CPC 100</h3><p><span data-l="en">A versatile test system for electrical substations. Its intuitive interface and accurate results enable detailed analysis and better predictive maintenance.</span><span data-l="es">Sistema de pruebas versátil para subestaciones eléctricas. Su interfaz intuitiva y resultados precisos permiten análisis detallados y optimizan el mantenimiento predictivo.</span></p><div class="specs"><span><span data-l="en">20+ test types</span><span data-l="es">+20 tipos de prueba</span></span><span><span data-l="en">Substations</span><span data-l="es">Subestaciones</span></span></div></article>
-      <article class="eq"><div class="pic"><svg><use href="#i-ring"/></svg><div><img src="img/eq-cptd12.jpg" alt="OMICRON CP TD12" loading="lazy" draggable="false"></div></div><span class="brand-t">OMICRON</span><h3>CP TD12</h3><p><span data-l="en">High-voltage device that measures dissipation factor and capacitance to evaluate insulation in transformers and cables. Essential for acceptance testing and diagnosis.</span><span data-l="es">Equipo de alta tensión que mide el factor de disipación y la capacitancia para evaluar el aislamiento de transformadores y cables. Esencial en pruebas de aceptación y diagnóstico.</span></p><div class="specs"><span>tan δ</span><span><span data-l="en">Capacitance</span><span data-l="es">Capacitancia</span></span></div></article>
-      <article class="eq"><div class="pic"><svg><use href="#i-ring"/></svg><div><img src="img/eq-fluke376.jpg" alt="Fluke 376 clamp meter" loading="lazy" draggable="false"></div></div><span class="brand-t">Fluke</span><h3><span data-l="en">376 Clamp meter</span><span data-l="es">376 Pinza amperimétrica</span></h3><p><span data-l="en">Measures AC and DC current with True RMS accuracy. Its iFlex probe reaches difficult locations, ideal for maintenance and troubleshooting.</span><span data-l="es">Mide corriente AC y DC con precisión True RMS. Su sonda iFlex llega a lugares de difícil acceso, ideal para mantenimiento y diagnóstico.</span></p><div class="specs"><span>1,000 A AC/DC</span><span>2,500 A iFlex</span><span>True RMS</span></div></article>
-      <article class="eq"><div class="pic"><svg><use href="#i-ring"/></svg><div><img src="img/eq-mi3210.jpg" alt="Metrel MI 3210 insulation tester" loading="lazy" draggable="false"></div></div><span class="brand-t">Metrel</span><h3>MI 3210</h3><p><span data-l="en">Insulation tester for insulation resistance, preventive maintenance, safety-standard verification and electrical fault diagnosis.</span><span data-l="es">Medidor de aislamiento para resistencia de aislamiento, mantenimiento preventivo, verificación de normas de seguridad y diagnóstico de fallas eléctricas.</span></p><div class="specs"><span><span data-l="en">Insulation resistance</span><span data-l="es">Resistencia de aislamiento</span></span></div></article>
-      <article class="eq"><div class="pic"><svg><use href="#i-ring"/></svg><div><img src="img/eq-mi2892.jpg" alt="Metrel MI 2892 power quality analyzer" loading="lazy" draggable="false"></div></div><span class="brand-t">Metrel</span><h3>MI 2892</h3><p><span data-l="en">Power quality analyzer: voltage, current, frequency, power and energy, plus harmonics and voltage fluctuations, to keep your system stable and efficient.</span><span data-l="es">Analizador de calidad de energía: tensión, corriente, frecuencia, potencia y energía, además de armónicos y fluctuaciones de tensión, para un sistema estable y eficiente.</span></p><div class="specs"><span><span data-l="en">Power quality</span><span data-l="es">Calidad de energía</span></span><span><span data-l="en">Harmonics</span><span data-l="es">Armónicos</span></span></div></article>
-      <article class="eq"><div class="pic"><svg><use href="#i-ring"/></svg><div><img src="img/eq-flir.jpg" alt="FLIR thermal camera" loading="lazy" draggable="false"></div></div><span class="brand-t">FLIR</span><h3><span data-l="en">Thermal camera</span><span data-l="es">Cámara termográfica</span></h3><p><span data-l="en">Captures infrared radiation and turns it into visible images, detecting hot spots and heat-related losses before failures occur.</span><span data-l="es">Captura la radiación infrarroja y la convierte en imágenes visibles, detectando puntos calientes y pérdidas por calor antes de que ocurran fallas.</span></p><div class="specs"><span><span data-l="en">Thermography</span><span data-l="es">Termografía</span></span><span><span data-l="en">Hot spots</span><span data-l="es">Puntos calientes</span></span></div></article>
-      <article class="eq"><div class="pic"><svg><use href="#i-ring"/></svg><div><img src="img/eq-amprobe.jpg" alt="AMPROBE wire tracer" loading="lazy" draggable="false"></div></div><span class="brand-t">Amprobe</span><h3><span data-l="en">Wire tracer</span><span data-l="es">Localizador de cables</span></h3><p><span data-l="en">Identifies cables without disconnecting them, on energized and de-energized circuits. Locates cables in walls, floors and ceilings, breakers and faults.</span><span data-l="es">Identifica cables sin desconectarlos, en circuitos energizados y desenergizados. Ubica cables en paredes, pisos y techos, interruptores y fallas.</span></p><div class="specs"><span><span data-l="en">Energized circuits</span><span data-l="es">Circuitos energizados</span></span><span><span data-l="en">Fault location</span><span data-l="es">Ubicación de fallas</span></span></div></article>
-      <article class="eq"><div class="pic"><svg><use href="#i-ring"/></svg><div><img src="img/eq-cmc356.jpg" alt="OMICRON CMC 356" loading="lazy" draggable="false"></div></div><span class="brand-t">OMICRON</span><h3>CMC 356</h3><p><span data-l="en">Tests protection and control systems by simulating a wide range of grid conditions, making relay and meter testing accurate and reliable.</span><span data-l="es">Prueba sistemas de protección y control simulando diversas condiciones de red, para pruebas de relés y medidores precisas y confiables.</span></p><div class="specs"><span><span data-l="en">Relay testing</span><span data-l="es">Prueba de relés</span></span><span><span data-l="en">Meter testing</span><span data-l="es">Prueba de medidores</span></span></div></article>
-      <article class="eq"><div class="pic"><svg><use href="#i-ring"/></svg><div><img src="img/eq-fluke1625.jpg" alt="Fluke 1625 earth ground tester" loading="lazy" draggable="false"></div></div><span class="brand-t">Fluke</span><h3><span data-l="en">1625 Earth tester</span><span data-l="es">1625 Telurómetro</span></h3><p><span data-l="en">Measures grounding resistance to prevent electric shock and optimize performance, with fast, accurate results that support safety compliance.</span><span data-l="es">Mide la resistencia de puesta a tierra para prevenir descargas eléctricas y optimizar el desempeño, con resultados rápidos y precisos que respaldan el cumplimiento de normas.</span></p><div class="specs"><span><span data-l="en">3- &amp; 4-pole</span><span data-l="es">3 y 4 polos</span></span><span><span data-l="en">Stakeless</span><span data-l="es">Sin estacas</span></span><span><span data-l="en">Selective</span><span data-l="es">Selectivo</span></span></div></article>
+    <div class="pfilters rv" role="group" aria-label="Filter"><button type="button" class="pf on" data-f="all"><span data-l="en">All</span><span data-l="es">Todos</span></button><button type="button" class="pf" data-f="ins"><span data-l="en">LV &amp; MV installations</span><span data-l="es">Instalaciones BT y MT</span></button><button type="button" class="pf" data-f="mnt"><span data-l="en">Maintenance</span><span data-l="es">Mantenimiento</span></button><button type="button" class="pf" data-f="tst"><span data-l="en">Testing &amp; studies</span><span data-l="es">Pruebas y estudios</span></button><button type="button" class="pf" data-f="met"><span data-l="en">Metal-mechanical</span><span data-l="es">Metalmecánica</span></button><button type="button" class="pf" data-f="trn"><span data-l="en">Training</span><span data-l="es">Capacitación</span></button></div>
+    <div class="masonry" id="masonry" data-lbgroup>
+      <button type="button" class="gi pj rv" data-cat="mnt" data-cap="Switchboard maintenance" data-cap-es="Mantenimiento de tablero eléctrico"><img src="img/team-panel.jpg" alt="" loading="lazy"><span><em><span data-l="en">Maintenance</span><span data-l="es">Mantenimiento</span></em><span data-l="en">Switchboard maintenance</span><span data-l="es">Mantenimiento de tablero eléctrico</span></span></button>
+      <button type="button" class="gi pj rv" data-cat="ins" data-cap="MV works on public roads" data-cap-es="Obras de media tensión en vía pública"><img src="img/r-street-mv.jpg" alt="" loading="lazy"><span><em><span data-l="en">LV &amp; MV installations</span><span data-l="es">Instalaciones BT y MT</span></em><span data-l="en">MV works on public roads</span><span data-l="es">Obras de media tensión en vía pública</span></span></button>
+      <button type="button" class="gi pj rv" data-cat="tst" data-cap="VLF testing of MV cables" data-cap-es="Prueba VLF en cables de media tensión"><img src="img/vlf-field.jpg" alt="" loading="lazy"><span><em><span data-l="en">Testing &amp; studies</span><span data-l="es">Pruebas y estudios</span></em><span data-l="en">VLF testing of MV cables</span><span data-l="es">Prueba VLF en cables de media tensión</span></span></button>
+      <button type="button" class="gi pj rv" data-cat="met" data-cap="Steel structure fabrication" data-cap-es="Fabricación de estructuras de acero"><img src="img/r-welding-sparks.jpg" alt="" loading="lazy"><span><em><span data-l="en">Metal-mechanical</span><span data-l="es">Metalmecánica</span></em><span data-l="en">Steel structure fabrication</span><span data-l="es">Fabricación de estructuras de acero</span></span></button>
+      <button type="button" class="gi pj rv" data-cat="mnt" data-cap="Distribution transformer maintenance" data-cap-es="Mantenimiento de transformador de distribución"><img src="img/r-transformer-hotstick.jpg" alt="" loading="lazy"><span><em><span data-l="en">Maintenance</span><span data-l="es">Mantenimiento</span></em><span data-l="en">Distribution transformer maintenance</span><span data-l="es">Mantenimiento de transformador de distribución</span></span></button>
+      <button type="button" class="gi pj rv" data-cat="tst" data-cap="Power quality measurement" data-cap-es="Medición de calidad de energía"><img src="img/pq-meter.jpg" alt="" loading="lazy"><span><em><span data-l="en">Testing &amp; studies</span><span data-l="es">Pruebas y estudios</span></em><span data-l="en">Power quality measurement</span><span data-l="es">Medición de calidad de energía</span></span></button>
+      <button type="button" class="gi pj rv" data-cat="ins" data-cap="Cable trays and lighting installation" data-cap-es="Instalación de bandejas y alumbrado"><img src="img/r-ceiling-install.jpg" alt="" loading="lazy"><span><em><span data-l="en">LV &amp; MV installations</span><span data-l="es">Instalaciones BT y MT</span></em><span data-l="en">Cable trays and lighting installation</span><span data-l="es">Instalación de bandejas y alumbrado</span></span></button>
+      <button type="button" class="gi pj rv" data-cat="tst" data-cap="Transformer testing" data-cap-es="Pruebas a transformador"><img src="img/r-transformer-test.jpg" alt="" loading="lazy"><span><em><span data-l="en">Testing &amp; studies</span><span data-l="es">Pruebas y estudios</span></em><span data-l="en">Transformer testing</span><span data-l="es">Pruebas a transformador</span></span></button>
+      <button type="button" class="gi pj rv" data-cat="mnt" data-cap="Measurements inside switchboards" data-cap-es="Mediciones en tableros eléctricos"><img src="img/panel-duo.jpg" alt="" loading="lazy"><span><em><span data-l="en">Maintenance</span><span data-l="es">Mantenimiento</span></em><span data-l="en">Measurements inside switchboards</span><span data-l="es">Mediciones en tableros eléctricos</span></span></button>
+      <button type="button" class="gi pj rv" data-cat="tst" data-cap="Field team on site" data-cap-es="Equipo técnico en campo"><img src="img/r-team-port.jpg" alt="" loading="lazy"><span><em><span data-l="en">Testing &amp; studies</span><span data-l="es">Pruebas y estudios</span></em><span data-l="en">Field team on site</span><span data-l="es">Equipo técnico en campo</span></span></button>
+      <button type="button" class="gi pj rv" data-cat="met" data-cap="Metal-mechanical work" data-cap-es="Trabajos metalmecánicos"><img src="img/welder-shield.jpg" alt="" loading="lazy"><span><em><span data-l="en">Metal-mechanical</span><span data-l="es">Metalmecánica</span></em><span data-l="en">Metal-mechanical work</span><span data-l="es">Trabajos metalmecánicos</span></span></button>
+      <button type="button" class="gi pj rv" data-cat="tst" data-cap="Protection relay testing" data-cap-es="Pruebas de sistemas de protección"><img src="img/r-cpc-kit.jpg" alt="" loading="lazy"><span><em><span data-l="en">Testing &amp; studies</span><span data-l="es">Pruebas y estudios</span></em><span data-l="en">Protection relay testing</span><span data-l="es">Pruebas de sistemas de protección</span></span></button>
+      <button type="button" class="gi pj rv" data-cat="mnt" data-cap="Measurements with arc-flash PPE" data-cap-es="Mediciones con EPP contra arco eléctrico"><img src="img/thermo-panel.jpg" alt="" loading="lazy"><span><em><span data-l="en">Maintenance</span><span data-l="es">Mantenimiento</span></em><span data-l="en">Measurements with arc-flash PPE</span><span data-l="es">Mediciones con EPP contra arco eléctrico</span></span></button>
+      <button type="button" class="gi pj rv" data-cat="tst" data-cap="Grounding resistance measurement" data-cap-es="Medición de resistencia de puesta a tierra"><img src="img/r-grounding-test.jpg" alt="" loading="lazy"><span><em><span data-l="en">Testing &amp; studies</span><span data-l="es">Pruebas y estudios</span></em><span data-l="en">Grounding resistance measurement</span><span data-l="es">Medición de resistencia de puesta a tierra</span></span></button>
+      <button type="button" class="gi pj rv" data-cat="met" data-cap="Structure finishing" data-cap-es="Acabado de estructuras metálicas"><img src="img/r-painting-structure.jpg" alt="" loading="lazy"><span><em><span data-l="en">Metal-mechanical</span><span data-l="es">Metalmecánica</span></em><span data-l="en">Structure finishing</span><span data-l="es">Acabado de estructuras metálicas</span></span></button>
+      <button type="button" class="gi pj rv" data-cat="tst" data-cap="Insulation testing" data-cap-es="Pruebas de aislamiento"><img src="img/r-insulation-gloves.jpg" alt="" loading="lazy"><span><em><span data-l="en">Testing &amp; studies</span><span data-l="es">Pruebas y estudios</span></em><span data-l="en">Insulation testing</span><span data-l="es">Pruebas de aislamiento</span></span></button>
+      <button type="button" class="gi pj rv" data-cat="trn" data-cap="Technical training" data-cap-es="Capacitación técnica"><img src="img/training.jpg" alt="" loading="lazy"><span><em><span data-l="en">Training</span><span data-l="es">Capacitación</span></em><span data-l="en">Technical training</span><span data-l="es">Capacitación técnica</span></span></button>
+      <button type="button" class="gi pj rv" data-cat="trn" data-cap="Safety and technical training" data-cap-es="Capacitación técnica y de seguridad"><img src="img/r-team-training.jpg" alt="" loading="lazy"><span><em><span data-l="en">Training</span><span data-l="es">Capacitación</span></em><span data-l="en">Safety and technical training</span><span data-l="es">Capacitación técnica y de seguridad</span></span></button>
     </div>
-    <div class="rail-bar" aria-hidden="true"><i id="rail-bar"></i></div>
-    <p class="swipe-hint"><span data-l="en">Swipe to see all 10 instruments</span><span data-l="es">Desliza para ver los 10 equipos</span> <svg><use href="#i-arrow"/></svg></p>
   </div>
 </section>
 
-<!-- ============ GALLERY ============ -->
-<section class="section" id="projects">
+<!-- ============ EQUIPMENT ============ -->
+<section class="section" id="equipment">
   <div class="wrap">
-    <div class="rv">
-      <span class="eyebrow"><span data-l="en">In the field</span><span data-l="es">En campo</span></span>
-      <h2 class="h2"><span data-l="en">Our crews, <span class="hl">on site</span>.</span><span data-l="es">Nuestro equipo, <span class="hl">en obra</span>.</span></h2>
-      <p class="lead"><span data-l="en">Tap any photo to open it full size.</span><span data-l="es">Toque cualquier foto para verla en tamaño completo.</span></p>
+    <div class="svc-head rv">
+      <div><span class="eyebrow"><span data-l="en">Specialized equipment and instruments</span><span data-l="es">Equipos e instrumentos especializados</span></span><h2 class="h2"><span data-l="en">Our own instruments, <span class="hl">ready</span> for the field.</span><span data-l="es">Instrumentos propios, <span class="hl">listos</span> para el campo.</span></h2></div>
+      <p class="lead" style="max-width:46ch"><span data-l="en">Electrical testing and diagnostic equipment we use in our studies and services, and that we also offer for rent. Tap any instrument to see it larger.</span><span data-l="es">Equipos de pruebas eléctricas y diagnóstico que utilizamos en nuestros estudios y servicios, y que también ofrecemos en alquiler. Toque un equipo para verlo en grande.</span></p>
+      <a href="https://wa.me/51948984301?text=Hola%20AYAHR%20CORP%2C%20quisiera%20consultar%20por%20el%20alquiler%20de%20equipos." target="_blank" rel="noopener" class="btn btn-y" style="margin-top:18px"><svg><use href="#i-wa"/></svg><span data-l="en">Ask about equipment rental</span><span data-l="es">Consultar alquiler de equipos</span></a>
     </div>
-    <div class="masonry" id="masonry">
-      <button class="gi rv" data-cap="Switchboard intervention" data-cap-es="Intervención en tablero"><img src="img/team-panel.jpg" alt="" loading="lazy"><span><span data-l="en">Switchboard intervention</span><span data-l="es">Intervención en tablero</span></span></button>
-      <button class="gi rv" data-cap="Field team on site" data-cap-es="Equipo en campo"><img src="img/r-team-port.jpg" alt="" loading="lazy"><span><span data-l="en">Field team on site</span><span data-l="es">Equipo en campo</span></span></button>
-      <button class="gi rv" data-cap="Transformer maintenance" data-cap-es="Mantenimiento de transformador"><img src="img/r-transformer-hotstick.jpg" alt="" loading="lazy"><span><span data-l="en">Transformer maintenance</span><span data-l="es">Mantenimiento de transformador</span></span></button>
-      <button class="gi rv" data-cap="VLF cable testing" data-cap-es="Prueba VLF de cables"><img src="img/vlf-field.jpg" alt="" loading="lazy"><span><span data-l="en">VLF cable testing</span><span data-l="es">Prueba VLF de cables</span></span></button>
-      <button class="gi rv" data-cap="Power quality measurement" data-cap-es="Medición de calidad de energía"><img src="img/pq-meter.jpg" alt="" loading="lazy"><span><span data-l="en">Power quality measurement</span><span data-l="es">Medición de calidad de energía</span></span></button>
-      <button class="gi rv" data-cap="Steel fabrication" data-cap-es="Fabricación en acero"><img src="img/r-welding-sparks.jpg" alt="" loading="lazy"><span><span data-l="en">Steel fabrication</span><span data-l="es">Fabricación en acero</span></span></button>
-      <button class="gi rv" data-cap="Switchboard measurements" data-cap-es="Mediciones en tablero"><img src="img/panel-duo.jpg" alt="" loading="lazy"><span><span data-l="en">Switchboard measurements</span><span data-l="es">Mediciones en tablero</span></span></button>
-      <button class="gi rv" data-cap="Transformer testing" data-cap-es="Pruebas a transformador"><img src="img/r-transformer-test.jpg" alt="" loading="lazy"><span><span data-l="en">Transformer testing</span><span data-l="es">Pruebas a transformador</span></span></button>
-      <button class="gi rv" data-cap="Team training" data-cap-es="Capacitación del equipo"><img src="img/training.jpg" alt="" loading="lazy"><span><span data-l="en">Team training</span><span data-l="es">Capacitación del equipo</span></span></button>
-      <button class="gi rv" data-cap="MV street works" data-cap-es="Obras de MT en vía pública"><img src="img/r-street-mv.jpg" alt="" loading="lazy"><span><span data-l="en">MV street works</span><span data-l="es">Obras de MT en vía pública</span></span></button>
-      <button class="gi rv" data-cap="Protection testing" data-cap-es="Pruebas de protección"><img src="img/r-cpc-kit.jpg" alt="" loading="lazy"><span><span data-l="en">Protection testing</span><span data-l="es">Pruebas de protección</span></span></button>
-      <button class="gi rv" data-cap="Metalwork" data-cap-es="Metalmecánica"><img src="img/welder-shield.jpg" alt="" loading="lazy"><span><span data-l="en">Metalwork</span><span data-l="es">Metalmecánica</span></span></button>
-      <button class="gi rv" data-cap="Measurements with arc-flash PPE" data-cap-es="Mediciones con EPP contra arco eléctrico"><img src="img/thermo-panel.jpg" alt="" loading="lazy"><span><span data-l="en">Measurements with arc-flash PPE</span><span data-l="es">Mediciones con EPP contra arco</span></span></button>
-      <button class="gi rv" data-cap="Indoor installation" data-cap-es="Instalación interior"><img src="img/r-ceiling-install.jpg" alt="" loading="lazy"><span><span data-l="en">Indoor installation</span><span data-l="es">Instalación interior</span></span></button>
-      <button class="gi rv" data-cap="Grounding measurement" data-cap-es="Medición de puesta a tierra"><img src="img/r-grounding-test.jpg" alt="" loading="lazy"><span><span data-l="en">Grounding measurement</span><span data-l="es">Medición de puesta a tierra</span></span></button>
-      <button class="gi rv" data-cap="Structure finishing" data-cap-es="Acabado de estructuras"><img src="img/r-painting-structure.jpg" alt="" loading="lazy"><span><span data-l="en">Structure finishing</span><span data-l="es">Acabado de estructuras</span></span></button>
-      <button class="gi rv" data-cap="Insulation testing" data-cap-es="Pruebas de aislamiento"><img src="img/r-insulation-gloves.jpg" alt="" loading="lazy"><span><span data-l="en">Insulation testing</span><span data-l="es">Pruebas de aislamiento</span></span></button>
-      <button class="gi rv" data-cap="Safety &amp; technical training" data-cap-es="Capacitación técnica y de seguridad"><img src="img/r-team-training.jpg" alt="" loading="lazy"><span><span data-l="en">Safety &amp; technical training</span><span data-l="es">Capacitación técnica y de seguridad</span></span></button>
+    <div class="eq-grid" data-lbgroup>
+      <article class="eqc rv" tabindex="0"><div class="eqc-pic"><img src="img/eqn-vlf.jpg" alt="Megger SIN 62" loading="lazy"></div><span class="brand-t">Megger</span><h3>SIN 62</h3><p><span data-l="en">VLF test set for medium- and high-voltage cables.</span><span data-l="es">Equipo de pruebas VLF para cables de media y alta tensión.</span></p><span class="rent"><span data-l="en">Available for rent</span><span data-l="es">Disponible en alquiler</span></span></article>
+      <article class="eqc rv" tabindex="0"><div class="eqc-pic"><img src="img/eqn-ttru3.jpg" alt="Megger TTRU3" loading="lazy"></div><span class="brand-t">Megger</span><h3>TTRU3</h3><p><span data-l="en">Three-phase transformer turns-ratio test set.</span><span data-l="es">Equipo de pruebas para relación de transformación trifásica real.</span></p><span class="rent"><span data-l="en">Available for rent</span><span data-l="es">Disponible en alquiler</span></span></article>
+      <article class="eqc rv" tabindex="0"><div class="eqc-pic"><img src="img/eqn-cpc100.jpg" alt="OMICRON CPC 100" loading="lazy"></div><span class="brand-t">OMICRON</span><h3>CPC 100</h3><p><span data-l="en">Multifunctional test set for electrical testing in substations.</span><span data-l="es">Equipo multifuncional para pruebas eléctricas en subestaciones.</span></p><span class="rent"><span data-l="en">Available for rent</span><span data-l="es">Disponible en alquiler</span></span></article>
+      <article class="eqc rv" tabindex="0"><div class="eqc-pic"><img src="img/eqn-cptd12.jpg" alt="OMICRON CP TD12" loading="lazy"></div><span class="brand-t">OMICRON</span><h3>CP TD12</h3><p><span data-l="en">Test set for dissipation factor and capacitance measurements.</span><span data-l="es">Equipo para pruebas de factor de disipación y capacitancia.</span></p><span class="rent"><span data-l="en">Available for rent</span><span data-l="es">Disponible en alquiler</span></span></article>
+      <article class="eqc rv" tabindex="0"><div class="eqc-pic"><img src="img/eqn-cmc356.jpg" alt="OMICRON CMC 356" loading="lazy"></div><span class="brand-t">OMICRON</span><h3>CMC 356</h3><p><span data-l="en">Test set for protection and control systems.</span><span data-l="es">Equipo para pruebas de sistemas de protección y control.</span></p><span class="rent"><span data-l="en">Available for rent</span><span data-l="es">Disponible en alquiler</span></span></article>
+      <article class="eqc rv" tabindex="0"><div class="eqc-pic"><img src="img/eqn-mpk204e.jpg" alt="Megabras MPK 204E – 200 A" loading="lazy"></div><span class="brand-t">Megabras</span><h3>MPK 204E – 200 A</h3><p><span data-l="en">Micro-ohmmeter for very-low electrical resistance measurements.</span><span data-l="es">Microohmímetro para mediciones de muy baja resistencia eléctrica.</span></p><span class="rent"><span data-l="en">Available for rent</span><span data-l="es">Disponible en alquiler</span></span></article>
+      <article class="eqc rv" tabindex="0"><div class="eqc-pic"><img src="img/eqn-si1568.jpg" alt="Megger SI 1568" loading="lazy"></div><span class="brand-t">Megger</span><h3>SI 1568</h3><p><span data-l="en">Megohmmeter for insulation resistance measurement.</span><span data-l="es">Megóhmetro para medición de resistencia de aislamiento.</span></p><span class="rent"><span data-l="en">Available for rent</span><span data-l="es">Disponible en alquiler</span></span></article>
+      <article class="eqc rv" tabindex="0"><div class="eqc-pic"><img src="img/eqn-mi3210.jpg" alt="Metrel MI 3210" loading="lazy"></div><span class="brand-t">Metrel</span><h3>MI 3210</h3><p><span data-l="en">Insulation resistance tester.</span><span data-l="es">Medidor de resistencia de aislamiento.</span></p><span class="rent"><span data-l="en">Available for rent</span><span data-l="es">Disponible en alquiler</span></span></article>
+      <article class="eqc rv" tabindex="0"><div class="eqc-pic"><img src="img/eqn-mi2892.jpg" alt="Metrel MI 2892" loading="lazy"></div><span class="brand-t">Metrel</span><h3>MI 2892</h3><p><span data-l="en">Power quality analyzer.</span><span data-l="es">Analizador de calidad de energía eléctrica.</span></p><span class="rent"><span data-l="en">Available for rent</span><span data-l="es">Disponible en alquiler</span></span></article>
+      <article class="eqc rv" tabindex="0"><div class="eqc-pic"><img src="img/eqn-pqm700.jpg" alt="Sonel PQM-700" loading="lazy"></div><span class="brand-t">Sonel</span><h3>PQM-700</h3><p><span data-l="en">Power network and power quality analyzer.</span><span data-l="es">Analizador de redes y calidad de energía.</span></p><span class="rent"><span data-l="en">Available for rent</span><span data-l="es">Disponible en alquiler</span></span></article>
+      <article class="eqc rv" tabindex="0"><div class="eqc-pic"><img src="img/eqn-md9272.jpg" alt="Metrel MD 9272" loading="lazy"></div><span class="brand-t">Metrel</span><h3>MD 9272</h3><p><span data-l="en">Milliamp (leakage current) clamp meter.</span><span data-l="es">Pinza miliamperimétrica.</span></p><span class="rent"><span data-l="en">Available for rent</span><span data-l="es">Disponible en alquiler</span></span></article>
+      <article class="eqc rv" tabindex="0"><div class="eqc-pic"><img src="img/eqn-fluke376.jpg" alt="Fluke 376" loading="lazy"></div><span class="brand-t">Fluke</span><h3>376</h3><p><span data-l="en">True RMS clamp meter with iFlex probe.</span><span data-l="es">Pinza amperimétrica con tecnología True RMS y sonda iFlex.</span></p><span class="rent"><span data-l="en">Available for rent</span><span data-l="es">Disponible en alquiler</span></span></article>
+      <article class="eqc rv" tabindex="0"><div class="eqc-pic"><img src="img/eqn-fluke1625.jpg" alt="Fluke 1625 GEO" loading="lazy"></div><span class="brand-t">Fluke</span><h3>1625 GEO</h3><p><span data-l="en">Earth ground tester for grounding resistance measurements.</span><span data-l="es">Telurómetro para mediciones de resistencia de puesta a tierra.</span></p><span class="rent"><span data-l="en">Available for rent</span><span data-l="es">Disponible en alquiler</span></span></article>
+      <article class="eqc rv" tabindex="0"><div class="eqc-pic"><img src="img/eqn-flir.jpg" alt="FLIR FLIR" loading="lazy"></div><span class="brand-t">FLIR</span><h3><span data-l="en">Thermal camera</span><span data-l="es">Cámara termográfica</span></h3><p><span data-l="en">Equipment for inspections using infrared imaging.</span><span data-l="es">Equipo para inspecciones mediante imágenes infrarrojas.</span></p><span class="rent"><span data-l="en">Available for rent</span><span data-l="es">Disponible en alquiler</span></span></article>
+      <article class="eqc rv" tabindex="0"><div class="eqc-pic"><img src="img/eqn-amprobe.jpg" alt="Amprobe TIC 300 PRO" loading="lazy"></div><span class="brand-t">Amprobe</span><h3>TIC 300 PRO</h3><p><span data-l="en">Voltage detector and electrical line and conductor locator.</span><span data-l="es">Detector de voltaje y localizador de líneas y conductores eléctricos.</span></p><span class="rent"><span data-l="en">Available for rent</span><span data-l="es">Disponible en alquiler</span></span></article>
+    </div>
+    <p class="note-line"><span data-l="en">We also have other specialized equipment, instruments and accessories for measurement, testing, diagnostics, maintenance and electrical installations. Images for reference.</span><span data-l="es">También contamos con otros equipos, instrumentos y accesorios especializados para medición, pruebas, diagnóstico, mantenimiento e instalaciones eléctricas. Imágenes referenciales.</span></p>
+  </div>
+</section>
+
+<!-- ============ PPE RENTAL ============ -->
+<section class="section alt" id="ppe">
+  <div class="wrap">
+    <div class="ppe-head">
+      <div class="rv">
+        <span class="eyebrow"><span data-l="en">PPE rental</span><span data-l="es">Alquiler de EPP</span></span>
+        <h2 class="h2"><span data-l="en">Certified protection, <span class="hl">ready to rent</span>.</span><span data-l="es">Protección certificada, <span class="hl">lista para alquilar</span>.</span></h2>
+        <p class="lead"><span data-l="en">We rent personal protective equipment for electrical and industrial work, available according to your requirements.</span><span data-l="es">Ofrecemos alquiler de equipos de protección personal destinados a trabajos eléctricos e industriales, disponibles según su requerimiento.</span></p>
+        <a href="https://wa.me/51948984301?text=Hola%20AYAHR%20CORP%2C%20quisiera%20consultar%20por%20el%20alquiler%20de%20EPP." target="_blank" rel="noopener" class="btn btn-y" style="margin-top:22px"><svg><use href="#i-wa"/></svg><span data-l="en">Ask about PPE rental</span><span data-l="es">Consultar alquiler de EPP</span></a>
+      </div>
+      <ul class="bul two rv" style="align-self:end"><li><span data-l="en">Arc-flash protective suits</span><span data-l="es">Trajes de protección contra arco eléctrico</span></li><li><span data-l="en">Salisbury suits and protective equipment</span><span data-l="es">Trajes y equipos de protección Salisbury</span></li><li><span data-l="en">Safety helmets</span><span data-l="es">Cascos de seguridad</span></li><li><span data-l="en">Arc-flash face protection and hoods</span><span data-l="es">Protección facial y capuchas contra arco eléctrico</span></li><li><span data-l="en">Insulating gloves</span><span data-l="es">Guantes dieléctricos</span></li><li><span data-l="en">Protective over-gloves</span><span data-l="es">Sobreguantes de protección</span></li><li><span data-l="en">Safety footwear</span><span data-l="es">Calzado de seguridad</span></li><li><span data-l="en">Other PPE accessories</span><span data-l="es">Otros accesorios de protección personal</span></li></ul>
+    </div>
+    <div class="ppe-rail" data-lbgroup>
+      <button type="button" class="ppe" data-cap="Arc-flash face shield 20 cal/cm²" data-cap-es="Careta antiarco 20 cal/cm²"><span class="ppe-pic"><img src="img/ppe-01.jpg" alt="" loading="lazy"></span><span class="ppe-t"><span data-l="en">Arc-flash face shield 20 cal/cm²</span><span data-l="es">Careta antiarco 20 cal/cm²</span></span></button>
+      <button type="button" class="ppe" data-cap="Salisbury SK40M arc-flash kit 40 cal/cm²" data-cap-es="Kit de protección arc flash Salisbury SK40M 40 cal/cm²"><span class="ppe-pic"><img src="img/ppe-14.jpg" alt="" loading="lazy"></span><span class="ppe-t"><span data-l="en">Salisbury SK40M arc-flash kit 40 cal/cm²</span><span data-l="es">Kit de protección arc flash Salisbury SK40M 40 cal/cm²</span></span></button>
+      <button type="button" class="ppe" data-cap="Arc-flash balaclava hood 25 cal/cm²" data-cap-es="Capucha balaclava 25 cal/cm²"><span class="ppe-pic"><img src="img/ppe-balaclava.jpg" alt="" loading="lazy"></span><span class="ppe-t"><span data-l="en">Arc-flash balaclava hood 25 cal/cm²</span><span data-l="es">Capucha balaclava 25 cal/cm²</span></span></button>
+      <button type="button" class="ppe" data-cap="Salisbury class 3 dielectric gloves (36 kV)" data-cap-es="Guantes dieléctricos Salisbury clase 3 (36 kV)"><span class="ppe-pic"><img src="img/ppe-16.jpg" alt="" loading="lazy"></span><span class="ppe-t"><span data-l="en">Salisbury class 3 dielectric gloves (36 kV)</span><span data-l="es">Guantes dieléctricos Salisbury clase 3 (36 kV)</span></span></button>
+      <button type="button" class="ppe" data-cap="Class 2 insulating gloves (17 kV)" data-cap-es="Guantes de aislamiento clase 2 (17 kV)"><span class="ppe-pic"><img src="img/ppe-09.jpg" alt="" loading="lazy"></span><span class="ppe-t"><span data-l="en">Class 2 insulating gloves (17 kV)</span><span data-l="es">Guantes de aislamiento clase 2 (17 kV)</span></span></button>
+      <button type="button" class="ppe" data-cap="CATU class 1 insulating gloves (7,500 V)" data-cap-es="Guantes aislantes CATU clase 1 (7 500 V)"><span class="ppe-pic"><img src="img/ppe-13.jpg" alt="" loading="lazy"></span><span class="ppe-t"><span data-l="en">CATU class 1 insulating gloves (7,500 V)</span><span data-l="es">Guantes aislantes CATU clase 1 (7 500 V)</span></span></button>
+      <button type="button" class="ppe" data-cap="Class 0 insulating gloves (1,000 V)" data-cap-es="Guantes de aislamiento clase 0 (1 000 V)"><span class="ppe-pic"><img src="img/ppe-07.jpg" alt="" loading="lazy"></span><span class="ppe-t"><span data-l="en">Class 0 insulating gloves (1,000 V)</span><span data-l="es">Guantes de aislamiento clase 0 (1 000 V)</span></span></button>
+      <button type="button" class="ppe" data-cap="Class 00 insulating gloves" data-cap-es="Guantes de aislamiento clase 00"><span class="ppe-pic"><img src="img/ppe-06.jpg" alt="" loading="lazy"></span><span class="ppe-t"><span data-l="en">Class 00 insulating gloves</span><span data-l="es">Guantes de aislamiento clase 00</span></span></button>
+      <button type="button" class="ppe" data-cap="Salisbury leather over-gloves" data-cap-es="Sobreguantes de cuero Salisbury"><span class="ppe-pic"><img src="img/ppe-15.jpg" alt="" loading="lazy"></span><span class="ppe-t"><span data-l="en">Salisbury leather over-gloves</span><span data-l="es">Sobreguantes de cuero Salisbury</span></span></button>
+      <button type="button" class="ppe" data-cap="Leather work gloves" data-cap-es="Guantes de badana"><span class="ppe-pic"><img src="img/ppe-04.jpg" alt="" loading="lazy"></span><span class="ppe-t"><span data-l="en">Leather work gloves</span><span data-l="es">Guantes de badana</span></span></button>
+      <button type="button" class="ppe" data-cap="MV insulating mat – class 4" data-cap-es="Manta aislante MT – clase 4"><span class="ppe-pic"><img src="img/ppe-02.jpg" alt="" loading="lazy"></span><span class="ppe-t"><span data-l="en">MV insulating mat – class 4</span><span data-l="es">Manta aislante MT – clase 4</span></span></button>
+      <button type="button" class="ppe" data-cap="LV insulating mat – class 0" data-cap-es="Manta aislante BT – clase 0"><span class="ppe-pic"><img src="img/ppe-05.jpg" alt="" loading="lazy"></span><span class="ppe-t"><span data-l="en">LV insulating mat – class 0</span><span data-l="es">Manta aislante BT – clase 0</span></span></button>
+      <button type="button" class="ppe" data-cap="CATU insulating stool 63 kV" data-cap-es="Banqueta aislante CATU 63 kV"><span class="ppe-pic"><img src="img/ppe-12.jpg" alt="" loading="lazy"></span><span class="ppe-t"><span data-l="en">CATU insulating stool 63 kV</span><span data-l="es">Banqueta aislante CATU 63 kV</span></span></button>
+      <button type="button" class="ppe" data-cap="Solucao SEVTT-2 telescopic hot stick 110 kV" data-cap-es="Pértiga telescópica Solucao SEVTT-2 110 kV"><span class="ppe-pic"><img src="img/ppe-10.jpg" alt="" loading="lazy"></span><span class="ppe-t"><span data-l="en">Solucao SEVTT-2 telescopic hot stick 110 kV</span><span data-l="es">Pértiga telescópica Solucao SEVTT-2 110 kV</span></span></button>
+      <button type="button" class="ppe" data-cap="Telescopic hot stick, 7 sections" data-cap-es="Pértiga telescópica de 7 cuerpos"><span class="ppe-pic"><img src="img/ppe-03.jpg" alt="" loading="lazy"></span><span class="ppe-t"><span data-l="en">Telescopic hot stick, 7 sections</span><span data-l="es">Pértiga telescópica de 7 cuerpos</span></span></button>
+      <button type="button" class="ppe" data-cap="CATU CS-45/2 rescue hook" data-cap-es="Pértiga de salvamento CATU CS-45/2"><span class="ppe-pic"><img src="img/ppe-11.jpg" alt="" loading="lazy"></span><span class="ppe-t"><span data-l="en">CATU CS-45/2 rescue hook</span><span data-l="es">Pértiga de salvamento CATU CS-45/2</span></span></button>
+    </div>
+    <p class="note-line"><span data-l="en">Swipe to see more · Images for reference</span><span data-l="es">Deslice para ver más · Imágenes referenciales</span></p>
+  </div>
+</section>
+
+<!-- ============ TRAINING ============ -->
+<section class="section" id="training">
+  <div class="wrap two-col">
+    <div class="rv tr-photos">
+      <div class="tr-a"><img src="img/training.jpg" alt="Technical training session" loading="lazy"></div>
+      <div class="tr-b"><img src="img/team-training.jpg" alt="Hands-on training with instruments" loading="lazy"></div>
+    </div>
+    <div class="rv">
+      <span class="eyebrow"><span data-l="en">Specialized technical training</span><span data-l="es">Capacitaciones técnicas especializadas</span></span>
+      <h2 class="h2"><span data-l="en">Your team, <span class="hl">trained</span> on the equipment it uses.</span><span data-l="es">Su equipo, <span class="hl">capacitado</span> en los equipos que utiliza.</span></h2>
+      <p class="lead"><span data-l="en">We train our clients’ personnel in the handling, installation, configuration and operation of electrical equipment and specialized instruments.</span><span data-l="es">Brindamos capacitaciones dirigidas al personal de nuestros clientes, enfocadas en el manejo, instalación, configuración y operación de equipos eléctricos e instrumentos especializados.</span></p>
+      <h4 class="mini-h" style="margin-top:24px"><span data-l="en">Training topics</span><span data-l="es">Temas de capacitación</span></h4>
+      <ul class="bul"><li><span data-l="en">Operation of power quality analyzers</span><span data-l="es">Manejo y operación de analizadores de redes</span></li><li><span data-l="en">Installation and configuration of electrical equipment</span><span data-l="es">Instalación y configuración de equipos eléctricos</span></li><li><span data-l="en">Use of measurement and diagnostic instruments</span><span data-l="es">Uso de instrumentos de medición y diagnóstico</span></li><li><span data-l="en">Technical installation procedures</span><span data-l="es">Procedimientos técnicos de instalación</span></li><li><span data-l="en">Practical operation demonstrations</span><span data-l="es">Demostraciones prácticas de funcionamiento</span></li><li><span data-l="en">Safety recommendations and best practices</span><span data-l="es">Recomendaciones de seguridad y buenas prácticas operativas</span></li></ul>
+      <p class="note-line" style="text-align:left"><span data-l="en">Sessions are tailored to each piece of equipment and each client’s needs.</span><span data-l="es">Las capacitaciones se adaptan a las características de los equipos y a las necesidades de cada cliente.</span></p>
     </div>
   </div>
 </section>
@@ -1304,14 +1460,17 @@ footer a:hover{color:#9A7300}
     <div class="rv">
       <span class="eyebrow"><span data-l="en">More information</span><span data-l="es">Más información</span></span>
       <h2 class="h2"><span data-l="en">Let's power your <span class="ul">next</span> project.</span><span data-l="es">Impulsemos su <span class="ul">próximo</span> proyecto.</span></h2>
-      <p class="lead"><span data-l="en">Tell us what you need: a study, an installation, a maintenance plan or a steel structure. We respond quickly.</span><span data-l="es">Cuéntenos qué necesita: un estudio, una instalación, un plan de mantenimiento o una estructura metálica. Respondemos rápido.</span></p>
+      <p class="lead"><span data-l="en">Tell us what you need: a study, an installation, a maintenance plan, a steel structure, PPE rental or training. We respond quickly.</span><span data-l="es">Cuéntenos qué necesita: un estudio, una instalación, un plan de mantenimiento, una estructura metálica, alquiler de EPP o una capacitación. Respondemos rápido.</span></p>
     </div>
     <div class="c-grid">
       <div class="c-items rv">
         <div class="ci"><span class="ic"><svg><use href="#i-mail"/></svg></span><span class="tx"><small><span data-l="en">Email</span><span data-l="es">Correo</span></small><b>servicios@ayahrcorp.com</b></span><span class="acts"><button type="button" class="mini-btn" data-copy="servicios@ayahrcorp.com"><svg><use href="#i-copy"/></svg><span data-l="en">Copy</span><span data-l="es">Copiar</span></button></span></div>
         <div class="ci"><span class="ic"><svg><use href="#i-phone"/></svg></span><span class="tx"><small><span data-l="en">Phone · WhatsApp</span><span data-l="es">Teléfono · WhatsApp</span></small><b>+51 948 984 301</b></span><span class="acts"><a class="mini-btn wa" href="https://wa.me/51948984301" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Chat</a><button type="button" class="mini-btn" data-copy="+51 948 984 301"><svg><use href="#i-copy"/></svg><span data-l="en">Copy</span><span data-l="es">Copiar</span></button></span></div>
-        <div class="ci"><span class="ic"><svg><use href="#i-phone"/></svg></span><span class="tx"><small><span data-l="en">Phone · WhatsApp</span><span data-l="es">Teléfono · WhatsApp</span></small><b>+51 956 412 430</b></span><span class="acts"><a class="mini-btn wa" href="https://wa.me/51956412430" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Chat</a><button type="button" class="mini-btn" data-copy="+51 956 412 430"><svg><use href="#i-copy"/></svg><span data-l="en">Copy</span><span data-l="es">Copiar</span></button></span></div>
+        <div class="ci"><span class="ic"><svg><use href="#i-phone"/></svg></span><span class="tx"><small><span data-l="en">Phone · WhatsApp</span><span data-l="es">Teléfono · WhatsApp</span></small><b>+51 977 324 379</b></span><span class="acts"><a class="mini-btn wa" href="https://wa.me/51977324379" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Chat</a><button type="button" class="mini-btn" data-copy="+51 977 324 379"><svg><use href="#i-copy"/></svg><span data-l="en">Copy</span><span data-l="es">Copiar</span></button></span></div>
         <div class="ci"><span class="ic"><svg><use href="#i-phone"/></svg></span><span class="tx"><small><span data-l="en">Phone · WhatsApp</span><span data-l="es">Teléfono · WhatsApp</span></small><b>+51 970 002 928</b></span><span class="acts"><a class="mini-btn wa" href="https://wa.me/51970002928" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Chat</a><button type="button" class="mini-btn" data-copy="+51 970 002 928"><svg><use href="#i-copy"/></svg><span data-l="en">Copy</span><span data-l="es">Copiar</span></button></span></div>
+        <div class="ci"><span class="ic"><svg><use href="#i-pin"/></svg></span><span class="tx"><small><span data-l="en">Address</span><span data-l="es">Dirección</span></small><b class="plain">Calle Guayabas N.° 382, Urb. Los Norteños, Los Olivos, Lima, Perú</b></span><span class="acts"><a class="mini-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Calle+Guayabas+382+Urb.+Los+Norte%C3%B1os+Los+Olivos+Lima+Peru" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg><span data-l="en">Map</span><span data-l="es">Ver mapa</span></a></span></div>
+        <div class="ci"><span class="ic"><svg><use href="#i-clock"/></svg></span><span class="tx"><small><span data-l="en">Business hours</span><span data-l="es">Horario de atención</span></small><b class="plain"><span data-l="en">8:00 a.m. – 1:00 p.m. and 2:00 p.m. – 6:00 p.m.</span><span data-l="es">8:00 a. m. – 1:00 p. m. y 2:00 p. m. – 6:00 p. m.</span></b></span></div>
+        <div class="socials"><a href="https://www.facebook.com/profile.php?id=61594067754145" target="_blank" rel="noopener" aria-label="Facebook"><svg><use href="#i-fb"/></svg>Facebook</a><a href="https://www.instagram.com/ayahrcorp" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#i-ig"/></svg>Instagram</a><a href="https://www.linkedin.com/in/ayahr-corp-s-a-c-574a22431/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg><use href="#i-in"/></svg>LinkedIn</a></div>
       </div>
       <form class="form rv" id="qform" novalidate>
         <h3><span data-l="en">Request a quote</span><span data-l="es">Solicitar cotización</span></h3>
@@ -1330,6 +1489,9 @@ footer a:hover{color:#9A7300}
             <option value="Thermographic analysis" data-es="Análisis termográfico">Thermographic analysis</option>
             <option value="Grounding system" data-es="Sistema de puesta a tierra">Grounding system</option>
             <option value="Metal structures" data-es="Estructuras metálicas">Metal structures</option>
+            <option value="Test equipment rental" data-es="Alquiler de equipos de prueba">Test equipment rental</option>
+            <option value="PPE rental" data-es="Alquiler de EPP">PPE rental</option>
+            <option value="Technical training" data-es="Capacitación técnica">Technical training</option>
             <option value="Other" data-es="Otro">Other</option>
           </select></div>
         <div class="fld"><label for="f-msg"><span data-l="en">Project details</span><span data-l="es">Detalles del proyecto</span></label><textarea id="f-msg" name="message" placeholder="Location, scope, voltage level, timeline…" data-ph-es="Ubicación, alcance, nivel de tensión, plazos…"></textarea></div>
@@ -1348,8 +1510,8 @@ footer a:hover{color:#9A7300}
         <a href="#top" class="brand" style="display:inline-flex"><span class="brand-mk"><img src="img/logo.png" alt=""></span><span><b>AYAHR CORP</b><small>S.A.C. · PERÚ</small></span></a>
         <p style="margin-top:16px;max-width:42ch;font-size:.95rem"><span data-l="en">Servicios eléctricos integral, estructuras metálicas y otros. Integrated electrical engineering and metal-mechanical solutions.</span><span data-l="es">Servicios eléctricos integral, estructuras metálicas y otros. Soluciones integrales de ingeniería eléctrica y metalmecánica.</span></p>
       </div>
-      <div><h4><span data-l="en">Services</span><span data-l="es">Servicios</span></h4><a href="#maintenance"><span data-l="en">Maintenance</span><span data-l="es">Mantenimiento</span></a><a href="#power-quality"><span data-l="en">Power quality</span><span data-l="es">Calidad de energía</span></a><a href="#thermography"><span data-l="en">Thermography</span><span data-l="es">Termografía</span></a><a href="#installation"><span data-l="en">MV &amp; LV installation</span><span data-l="es">Instalación MT y BT</span></a><a href="#studies"><span data-l="en">Electrical studies</span><span data-l="es">Estudios eléctricos</span></a><a href="#grounding"><span data-l="en">Grounding</span><span data-l="es">Puesta a tierra</span></a><a href="#structures"><span data-l="en">Metal structures</span><span data-l="es">Estructuras metálicas</span></a></div>
-      <div><h4><span data-l="en">Contact</span><span data-l="es">Contacto</span></h4><p style="font-family:var(--mono);font-size:.88rem;line-height:2;color:var(--head)">servicios@ayahrcorp.com<br>+51 948 984 301<br>+51 956 412 430<br>+51 970 002 928</p></div>
+      <div><h4><span data-l="en">Services</span><span data-l="es">Servicios</span></h4><a href="#installation"><span data-l="en">LV &amp; MV installations</span><span data-l="es">Instalaciones BT y MT</span></a><a href="#maintenance"><span data-l="en">Maintenance</span><span data-l="es">Mantenimiento</span></a><a href="#power-quality"><span data-l="en">Power quality</span><span data-l="es">Calidad de energía</span></a><a href="#thermography"><span data-l="en">Thermography</span><span data-l="es">Termografía</span></a><a href="#studies"><span data-l="en">Electrical studies</span><span data-l="es">Estudios eléctricos</span></a><a href="#grounding"><span data-l="en">Grounding</span><span data-l="es">Puesta a tierra</span></a><a href="#structures"><span data-l="en">Metal structures</span><span data-l="es">Estructuras metálicas</span></a><a href="#ppe"><span data-l="en">PPE rental</span><span data-l="es">Alquiler de EPP</span></a><a href="#training"><span data-l="en">Training</span><span data-l="es">Capacitaciones</span></a></div>
+      <div><h4><span data-l="en">Contact</span><span data-l="es">Contacto</span></h4><p style="font-family:var(--mono);font-size:.86rem;line-height:2;color:var(--head)">servicios@ayahrcorp.com<br>+51 948 984 301<br>+51 977 324 379<br>+51 970 002 928</p><p style="font-size:.86rem;margin-top:8px">Calle Guayabas N.° 382, Urb. Los Norteños, Los Olivos, Lima</p><div class="socials f-soc"><a href="https://www.facebook.com/profile.php?id=61594067754145" target="_blank" rel="noopener" aria-label="Facebook"><svg><use href="#i-fb"/></svg></a><a href="https://www.instagram.com/ayahrcorp" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a><a href="https://www.linkedin.com/in/ayahr-corp-s-a-c-574a22431/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg><use href="#i-in"/></svg></a></div></div>
     </div>
     <div class="f-bottom"><span>© 2026 AYAHR CORP S.A.C. <span data-l="en">All rights reserved.</span><span data-l="es">Todos los derechos reservados.</span></span><span>Compromiso · Calidad · Confiabilidad</span></div>
   </div>
@@ -1415,11 +1577,11 @@ const nav=$('#nav'),prog=$('#progress');
 let ticking=false;
 const onScroll=()=>{if(ticking)return;ticking=true;requestAnimationFrame(()=>{const y=scrollY,h=root.scrollHeight-innerHeight;nav.classList.toggle('solid',y>20);prog.style.transform=`scaleX(${h>0?Math.min(1,y/h):0})`;ticking=false})};
 addEventListener('scroll',onScroll,{passive:true});onScroll();
-const group={about:'about',services:'services',maintenance:'maintenance','power-quality':'maintenance',thermography:'maintenance',installation:'services',studies:'studies',grounding:'studies',structures:'services',equipment:'equipment',projects:'projects',values:'projects'};
+const group={about:'about',specialties:'specialties',services:'services',maintenance:'services','power-quality':'services',thermography:'services',installation:'services',studies:'services',grounding:'services',structures:'services',projects:'projects',equipment:'equipment',ppe:'ppe',training:'ppe'};
 const navLinks=$$('.links a');
 const setActive=id=>navLinks.forEach(a=>a.classList.toggle('on',id&&a.getAttribute('href')==='#'+id));
 const secIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)setActive(group[e.target.id]||null)}),{rootMargin:'-45% 0px -54% 0px'});
-['top','about','services','maintenance','power-quality','thermography','installation','studies','grounding','structures','equipment','projects','values','contact'].forEach(id=>{const el=document.getElementById(id);el&&secIO.observe(el)});
+['top','about','specialties','services','maintenance','power-quality','thermography','installation','studies','grounding','structures','projects','equipment','ppe','training','values','contact'].forEach(id=>{const el=document.getElementById(id);el&&secIO.observe(el)});
 
 /* ---------- mobile menu ---------- */
 const burger=$('#burger');
@@ -1536,33 +1698,27 @@ let pageVisible=!document.hidden;document.addEventListener('visibilitychange',()
   whenVisible(c,v=>{vis=v;if(v)size()});requestAnimationFrame(loop);
 })();
 
-/* ---------- equipment rail ---------- */
+/* ---------- lightbox (projects, equipment, PPE) ---------- */
 (function(){
-  const rail=$('#rail'),bar=$('#rail-bar'),pv=$('#eq-prev'),nx=$('#eq-next');
-  const step=()=>{const card=rail.querySelector('.eq');return card?card.getBoundingClientRect().width+16:300};
-  pv.onclick=()=>rail.scrollBy({left:-step(),behavior:'smooth'});nx.onclick=()=>rail.scrollBy({left:step(),behavior:'smooth'});
-  const upd=()=>{const max=rail.scrollWidth-rail.clientWidth,frac=rail.clientWidth/rail.scrollWidth;bar.style.width=(frac*100)+'%';bar.style.transform=`translateX(${max>0?rail.scrollLeft/max*(1/frac-1)*100:0}%)`;pv.disabled=rail.scrollLeft<4;nx.disabled=rail.scrollLeft>max-4};
-  rail.addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd();setTimeout(upd,800);
-  let down=false,sx=0,sl=0,moved=false;
-  rail.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;moved=false;sx=e.clientX;sl=rail.scrollLeft});
-  addEventListener('pointermove',e=>{if(!down)return;const dx=e.clientX-sx;if(Math.abs(dx)>4){moved=true;rail.classList.add('drag')}rail.scrollLeft=sl-dx});
-  addEventListener('pointerup',()=>{if(!down)return;down=false;rail.classList.remove('drag')});
-  rail.addEventListener('click',e=>{if(moved){e.preventDefault();e.stopPropagation();moved=false}},true);
-})();
-
-/* ---------- lightbox ---------- */
-(function(){
-  const items=$$('#masonry .gi'),lb=$('#lb'),img=$('#lb-img'),cap=$('#lb-cap');let i=0,lastFocus=null,sx=null,sy=null;
-  const capOf=it=>L==='es'?it.dataset.capEs:it.dataset.cap;
-  const open=k=>{i=(k+items.length)%items.length;const it=items[i];img.src=it.querySelector('img').src;img.alt=capOf(it);cap.textContent=capOf(it)+'  ·  '+(i+1)+' / '+items.length;
+  const lb=$('#lb'),img=$('#lb-img'),cap=$('#lb-cap');let list=[],i=0,lastFocus=null,sx=null,sy=null;
+  const capOf=it=>{if(it.dataset.cap)return L==='es'?it.dataset.capEs:it.dataset.cap;const h=it.querySelector('h3');const b=it.querySelector('.brand-t');return (b?b.textContent+' ':'')+(h?h.innerText:'')};
+  const open=k=>{i=(k+list.length)%list.length;const it=list[i];img.src=it.querySelector('img').src;img.alt=capOf(it);cap.textContent=capOf(it)+'  ·  '+(i+1)+' / '+list.length;
     if(!lb.classList.contains('open')){lb.classList.add('open');lb.setAttribute('aria-hidden','false');root.style.overflow='hidden'}};
   const close=()=>{lb.classList.remove('open');lb.setAttribute('aria-hidden','true');root.style.overflow='';lastFocus&&lastFocus.focus({preventScroll:true})};
-  items.forEach((it,k)=>it.addEventListener('click',()=>{lastFocus=it;open(k);$('#lb-x').focus({preventScroll:true})}));
+  document.addEventListener('click',e=>{const it=e.target.closest('[data-lbgroup] .gi,[data-lbgroup] .eqc,[data-lbgroup] .ppe');if(!it)return;const g=it.closest('[data-lbgroup]');
+    list=[...g.querySelectorAll('.gi,.eqc,.ppe')].filter(x=>!x.hidden);lastFocus=it;open(list.indexOf(it));$('#lb-x').focus({preventScroll:true})});
   $('#lb-x').onclick=close;$('#lb-pv').onclick=e=>{e.stopPropagation();open(i-1)};$('#lb-nx').onclick=e=>{e.stopPropagation();open(i+1)};
   lb.addEventListener('click',e=>{if(e.target===lb)close()});
   addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight')open(i+1);if(e.key==='ArrowLeft')open(i-1)});
   lb.addEventListener('touchstart',e=>{const t=e.touches[0];sx=t.clientX;sy=t.clientY},{passive:true});
   lb.addEventListener('touchend',e=>{if(sx==null)return;const t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy))open(i+(dx<0?1:-1));else if(dy>90)close();sx=null},{passive:true});
+})();
+
+/* ---------- project filters ---------- */
+(function(){
+  const bs=$$('.pf'),its=$$('#masonry .gi');
+  bs.forEach(b=>b.addEventListener('click',()=>{bs.forEach(x=>x.classList.toggle('on',x===b));const f=b.dataset.f;
+    its.forEach(it=>{const show=f==='all'||it.dataset.cat===f;it.hidden=!show;it.classList.remove('pre','rv');if(show){it.classList.remove('pop');void it.offsetWidth;it.classList.add('pop')}})}));
 })();
 
 /* ---------- FAB hides over contact ---------- */
@@ -1618,7 +1774,7 @@ const whenLoaded=f=>loadDone&&!root.classList.contains('loading')?f():afterLoad.
 /* floating bolts in some sections */
 (function(){
   const sym='<svg viewBox="0 0 24 24"><use href="#i-bolt"/></svg>';
-  ['#services','#studies','#equipment','#values','#maintenance'].forEach((sel,si)=>{const sec=$(sel);if(!sec)return;
+  ['#services','#studies','#values','#maintenance','#specialties'].forEach((sel,si)=>{const sec=$(sel);if(!sec)return;
     for(let k=0;k<5;k++){const f=document.createElement('i');f.className='flt';f.setAttribute('aria-hidden','true');f.innerHTML=sym;const sz=14+Math.random()*22;
       f.style.cssText=`left:${4+Math.random()*90}%;top:${10+Math.random()*80}%;width:${sz}px;height:${sz}px;animation-duration:${9+Math.random()*8}s;animation-delay:-${Math.random()*12}s`;sec.appendChild(f)}});
 })();
@@ -1628,7 +1784,7 @@ $$('.svc').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBounding
 
 /* scroll parallax (reads parent rects, so no feedback) */
 (function(){
-  const items=[['.collage .round',.10],['.weld-wrap .mini',-.12],['.g-photos div',.08],['.ph-stack .b',-.1],['.wheel .hub',.06],['.team-row div',.09],['.strip figure img',.05]];
+  const items=[['.collage .round',.10],['.weld-wrap .mini',-.12],['.g-photos div',.08],['.ph-stack .b',-.1],['.wheel .hub',.06],['.team-row div',.09],['.strip figure img',.05],['.tr-b',-.1]];
   const els=[];items.forEach(([s,k])=>$$(s).forEach((el,i)=>els.push({el,k:(s==='.team-row div'&&i%2)?-k:k})));
   let pending=false;
   const run=()=>{pending=false;const vh=innerHeight;const reads=els.map(o=>o.el.parentElement.getBoundingClientRect());
@@ -1645,15 +1801,7 @@ $$('.svc').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBounding
       an.onfinish=()=>p.remove();setTimeout(()=>p.remove(),900)}},{passive:true});
 })();
 
-/* equipment rail gentle auto-advance */
-(function(){
-  const rail=$('#rail');let vis=false,lastUser=0;const mark=()=>lastUser=Date.now();
-  ['pointerdown','touchstart','wheel','keydown'].forEach(ev=>rail.addEventListener(ev,mark,{passive:true}));
-  ['#eq-prev','#eq-next'].forEach(s=>$(s).addEventListener('click',mark));
-  whenVisible(rail,v=>vis=v);
-  setInterval(()=>{if(!vis||!pageVisible||Date.now()-lastUser<9000)return;const card=rail.querySelector('.eq');const st=card.getBoundingClientRect().width+16;
-    if(rail.scrollLeft>=rail.scrollWidth-rail.clientWidth-4)rail.scrollTo({left:0,behavior:'smooth'});else rail.scrollBy({left:st,behavior:'smooth'})},3400);
-})();
+
 
 /* back to top with progress ring */
 (function(){
