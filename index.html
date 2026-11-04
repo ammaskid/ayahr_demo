@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="es" data-lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -472,7 +472,7 @@ svg.i{width:20px;height:20px;flex:none}
 .team-row div:hover img{transform:scale(1.1)}
 
 /* ---------- CONTACT ---------- */
-.contact{background:var(--volt);color:var(--on-volt);overflow:hidden}
+.contact{background:var(--volt);color:var(--on-volt);overflow:hidden;position:relative}
 .contact .eyebrow{color:var(--on-volt)}
 .contact .eyebrow::before{background:var(--on-volt)}
 .contact .h2{font-size:clamp(2.3rem,6vw,4.6rem)}
@@ -676,6 +676,61 @@ footer a:hover{color:#9A7300}
   .pfilters{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding:2px 16px 6px;scrollbar-width:none}.pfilters::-webkit-scrollbar{display:none}.pf{flex:none}
   .socials a{flex:1 1 auto;justify-content:center}
 }
+
+/* ===== v5 animation layer ===== */
+.vrail{position:fixed;left:max(4px,env(safe-area-inset-left,0px));top:calc(var(--nav-h) + env(safe-area-inset-top,0px) + 14px);bottom:22px;width:2px;background:rgba(14,19,32,.07);z-index:30;pointer-events:none;border-radius:2px}
+.vrail i{position:absolute;left:0;top:0;width:100%;height:100%;transform-origin:top;transform:scaleY(0);background:linear-gradient(var(--volt),var(--volt-2));border-radius:2px}
+.vrail b{position:absolute;left:50%;top:0;width:9px;height:9px;margin:-4.5px 0 0 -4.5px;border-radius:50%;background:#fff;box-shadow:0 0 0 2px var(--volt),0 0 12px 3px var(--volt);animation:sparkb .9s ease-in-out infinite}
+@keyframes sparkb{50%{box-shadow:0 0 0 2px var(--volt-2),0 0 22px 7px rgba(255,194,14,.9)}}
+#trail{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:250}
+.h2.split.in .hl{animation:hlflick 6s 1.6s infinite}
+@keyframes hlflick{0%,90%,100%{filter:none}91%{filter:brightness(1.6) drop-shadow(0 0 6px rgba(255,194,14,.9))}92%{filter:none}93%{filter:brightness(1.4) drop-shadow(0 0 4px rgba(255,194,14,.8))}94%{filter:none}}
+.eyebrow::before{transform-origin:left;animation:ebar 2.4s ease-in-out infinite}
+@keyframes ebar{0%,100%{transform:scaleX(1)}50%{transform:scaleX(.45)}}
+.wdiv{height:34px;overflow:hidden;line-height:0;background:transparent;position:relative;z-index:2;margin-block:-17px}
+.wdiv svg{width:200%;height:100%;display:block;animation:wslide 7s linear infinite}
+.wdiv path{fill:none;stroke-width:2;vector-effect:non-scaling-stroke}
+.wdiv .w1{stroke:var(--volt)}.wdiv .w2{stroke:var(--navy);opacity:.35}
+@keyframes wslide{to{transform:translateX(-25%)}}
+.sp::after{content:"";position:absolute;inset:0;border-radius:inherit;padding:2px;background:conic-gradient(from var(--ang,0deg),transparent 0 70%,var(--volt) 82%,#fff 86%,var(--volt) 90%,transparent 100%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);pointer-events:none;opacity:0;transition:opacity .5s}
+.sp.live::after{opacity:1;animation:angspin 3.2s linear infinite}
+@property --ang{syntax:"<angle>";inherits:false;initial-value:0deg}
+@keyframes angspin{to{--ang:360deg}}
+.sp>img{animation:kb2 14s ease-in-out infinite alternate}
+@keyframes kb2{from{transform:scale(1.02)}to{transform:scale(1.12) translate(-2%,-1%)}}
+.sp:hover>img{animation-play-state:paused}
+.sp .sp-ic{animation:icpulse 2.8s ease-in-out infinite}
+@keyframes icpulse{0%,100%{box-shadow:0 0 0 0 rgba(255,194,14,.7)}50%{box-shadow:0 0 0 9px rgba(255,194,14,0)}}
+.svc .sv-img{animation:kb3 16s ease-in-out infinite alternate}
+@keyframes kb3{to{transform:scale(1.08)}}
+.eqc-pic{position:relative}
+.eqc-pic::after{content:"";position:absolute;left:0;right:0;top:-30%;height:30%;background:linear-gradient(180deg,transparent,rgba(255,194,14,.28) 70%,rgba(255,194,14,.9) 98%,transparent);pointer-events:none;opacity:0}
+.eqc.scan .eqc-pic::after{animation:scan 3.6s ease-in-out infinite;opacity:1}
+.eq-grid .eqc:nth-child(3n+2).scan .eqc-pic::after{animation-delay:1.2s}.eq-grid .eqc:nth-child(3n).scan .eqc-pic::after{animation-delay:2.4s}
+@keyframes scan{0%{top:-30%}55%,100%{top:110%}}
+.eqc .rent{position:relative;overflow:hidden}
+.eqc .rent::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.9) 50%,transparent 70%);transform:translateX(-120%);animation:rentsh 4s ease-in-out infinite}
+@keyframes rentsh{0%,60%{transform:translateX(-120%)}100%{transform:translateX(120%)}}
+.ppe{transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.ppe-rail.go .ppe:nth-child(odd){animation:bob 4s ease-in-out infinite}
+.ppe-rail.go .ppe:nth-child(even){animation:bob 4s 2s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-6px)}}
+.gi.pj::before{content:"";position:absolute;inset:0;background:#fff;opacity:0;z-index:3;pointer-events:none}
+.gi.pj.flash::before{animation:camflash .7s ease-out}
+@keyframes camflash{0%{opacity:.85}100%{opacity:0}}
+.gi.pj img{animation:kb3 18s ease-in-out infinite alternate}
+.tr-photos{position:relative}
+.tr-ring{position:absolute;right:-3%;bottom:-3%;width:58%;aspect-ratio:1;z-index:2;pointer-events:none;animation:spin 16s linear infinite}
+.tr-ring circle{fill:none;stroke:var(--volt);stroke-width:1.4;stroke-dasharray:4 7}
+.tr-b{z-index:1}
+#cwave{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0;opacity:.55}
+.f-mega{position:relative;font-family:var(--display);font-weight:900;letter-spacing:-.05em;line-height:.9;font-size:clamp(3rem,13vw,11rem);margin-top:40px;user-select:none;white-space:nowrap;overflow:hidden}
+.f-mega span{display:block;color:transparent;-webkit-text-stroke:1.5px rgba(14,19,32,.18)}
+.f-mega .f-fill{position:absolute;inset:0;-webkit-text-stroke:0;background:linear-gradient(100deg,var(--volt) 0 40%,#FFE58A 50%,var(--volt-2) 60% 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;clip-path:inset(0 100% 0 0);transition:clip-path 2.2s cubic-bezier(.7,0,.2,1);animation:shine 5s ease-in-out infinite}
+.f-mega.in .f-fill{clip-path:inset(0 0 0 0)}
+.chip{transition:transform .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s}
+.svc-grid .svc.rv.pre,.sp-grid .sp.rv.pre,.eq-grid .eqc.rv.pre{transform:translateY(46px) rotateX(18deg) scale(.96);transform-origin:50% 100%}
+@media (max-width:600px){.vrail{width:2px;left:max(3px,env(safe-area-inset-left,0px))}.vrail b{width:7px;height:7px;margin:-3.5px 0 0 -3.5px}.wdiv{height:26px;margin-block:-13px}}
 /* reveal: only below-the-fold elements are hidden first; visible without JS */
 .rv{transition:opacity .85s cubic-bezier(.2,.8,.2,1),transform .85s cubic-bezier(.2,.8,.2,1)}
 .rv.pre{opacity:0;transform:translateY(36px)}
@@ -818,8 +873,10 @@ footer a:hover{color:#9A7300}
   <div class="ld-bar"><i></i></div>
   <p class="ld-t">Energía que impulsa el progreso</p>
 </div>
-<script>document.documentElement.classList.add('loading');setTimeout(function(){document.documentElement.classList.remove('loading')},4500);</script>
+<script>(function(){var d=document.documentElement,l='es',h=(location.hash||'').slice(1).toLowerCase();try{var st=localStorage.getItem('ayahr-lang-v2');if(st==='en'||st==='es')l=st}catch(e){}if(h==='en'||h==='es')l=h;d.setAttribute('data-lang',l);d.lang=l})();document.documentElement.classList.add('loading');setTimeout(function(){document.documentElement.classList.remove('loading')},4500);</script>
 <div class="progress" id="progress"></div>
+<div class="vrail" id="vrail" aria-hidden="true"><i id="vrail-fill"></i><b id="vrail-spark"></b></div>
+<canvas id="trail" aria-hidden="true"></canvas>
 
 <header class="nav" id="nav">
   <div class="wrap">
@@ -837,10 +894,10 @@ footer a:hover{color:#9A7300}
     </nav>
     <a href="#contact" class="btn btn-y btn-quote"><svg><use href="#i-bolt"/></svg><span data-l="en">Request a quote</span><span data-l="es">Solicitar cotización</span><svg class="arr"><use href="#i-arrow"/></svg></a>
     <div class="lang" id="lang">
-      <button class="lang-btn" id="lang-btn" aria-haspopup="true" aria-expanded="false" aria-label="Language / Idioma"><span id="lang-cur">EN</span><svg><use href="#i-down"/></svg></button>
+      <button class="lang-btn" id="lang-btn" aria-haspopup="true" aria-expanded="false" aria-label="Language / Idioma"><span id="lang-cur">ES</span><svg><use href="#i-down"/></svg></button>
       <div class="lang-menu" role="menu">
-        <button role="menuitemradio" aria-checked="true" data-set-lang="en"><b>EN</b>English</button>
-        <button role="menuitemradio" aria-checked="false" data-set-lang="es"><b>ES</b>Español</button>
+        <button role="menuitemradio" aria-checked="false" data-set-lang="en"><b>EN</b>English</button>
+        <button role="menuitemradio" aria-checked="true" data-set-lang="es"><b>ES</b>Español</button>
       </div>
     </div>
     <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span><span></span></button>
@@ -954,6 +1011,7 @@ footer a:hover{color:#9A7300}
   </div>
 </section>
 
+<div class="wdiv" aria-hidden="true"><svg viewBox="0 0 1200 40" preserveAspectRatio="none"><path class="w1" d="M0 20 Q 75 0 150 20 T 300 20 T 450 20 T 600 20 T 750 20 T 900 20 T 1050 20 T 1200 20 T 1350 20 T 1500 20"/><path class="w2" d="M0 20 Q 75 40 150 20 T 300 20 T 450 20 T 600 20 T 750 20 T 900 20 T 1050 20 T 1200 20 T 1350 20 T 1500 20"/></svg></div>
 <!-- ============ SPECIALTIES ============ -->
 <section class="section" id="specialties" style="padding-top:0">
   <div class="wrap">
@@ -1304,6 +1362,7 @@ footer a:hover{color:#9A7300}
   </div>
 </section>
 
+<div class="wdiv" aria-hidden="true"><svg viewBox="0 0 1200 40" preserveAspectRatio="none"><path class="w1" d="M0 20 Q 75 0 150 20 T 300 20 T 450 20 T 600 20 T 750 20 T 900 20 T 1050 20 T 1200 20 T 1350 20 T 1500 20"/><path class="w2" d="M0 20 Q 75 40 150 20 T 300 20 T 450 20 T 600 20 T 750 20 T 900 20 T 1050 20 T 1200 20 T 1350 20 T 1500 20"/></svg></div>
 <!-- ============ PROJECTS ============ -->
 <section class="section alt" id="projects">
   <div class="wrap">
@@ -1364,6 +1423,7 @@ footer a:hover{color:#9A7300}
   </div>
 </section>
 
+<div class="wdiv" aria-hidden="true"><svg viewBox="0 0 1200 40" preserveAspectRatio="none"><path class="w1" d="M0 20 Q 75 0 150 20 T 300 20 T 450 20 T 600 20 T 750 20 T 900 20 T 1050 20 T 1200 20 T 1350 20 T 1500 20"/><path class="w2" d="M0 20 Q 75 40 150 20 T 300 20 T 450 20 T 600 20 T 750 20 T 900 20 T 1050 20 T 1200 20 T 1350 20 T 1500 20"/></svg></div>
 <!-- ============ PPE RENTAL ============ -->
 <section class="section alt" id="ppe">
   <div class="wrap">
@@ -1403,7 +1463,7 @@ footer a:hover{color:#9A7300}
   <div class="wrap two-col">
     <div class="rv tr-photos">
       <div class="tr-a"><img src="img/training.jpg" alt="Technical training session" loading="lazy"></div>
-      <div class="tr-b"><img src="img/team-training.jpg" alt="Hands-on training with instruments" loading="lazy"></div>
+      <svg class="tr-ring" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48"/></svg><div class="tr-b"><img src="img/team-training.jpg" alt="Hands-on training with instruments" loading="lazy"></div>
     </div>
     <div class="rv">
       <span class="eyebrow"><span data-l="en">Specialized technical training</span><span data-l="es">Capacitaciones técnicas especializadas</span></span>
@@ -1453,8 +1513,10 @@ footer a:hover{color:#9A7300}
   </div>
 </section>
 
+<div class="wdiv" aria-hidden="true"><svg viewBox="0 0 1200 40" preserveAspectRatio="none"><path class="w1" d="M0 20 Q 75 0 150 20 T 300 20 T 450 20 T 600 20 T 750 20 T 900 20 T 1050 20 T 1200 20 T 1350 20 T 1500 20"/><path class="w2" d="M0 20 Q 75 40 150 20 T 300 20 T 450 20 T 600 20 T 750 20 T 900 20 T 1050 20 T 1200 20 T 1350 20 T 1500 20"/></svg></div>
 <!-- ============ CONTACT ============ -->
 <section class="section contact" id="contact">
+  <canvas id="cwave" aria-hidden="true"></canvas>
   <svg class="big-bolt" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-bolt"/></svg>
   <div class="wrap">
     <div class="rv">
@@ -1513,6 +1575,7 @@ footer a:hover{color:#9A7300}
       <div><h4><span data-l="en">Services</span><span data-l="es">Servicios</span></h4><a href="#installation"><span data-l="en">LV &amp; MV installations</span><span data-l="es">Instalaciones BT y MT</span></a><a href="#maintenance"><span data-l="en">Maintenance</span><span data-l="es">Mantenimiento</span></a><a href="#power-quality"><span data-l="en">Power quality</span><span data-l="es">Calidad de energía</span></a><a href="#thermography"><span data-l="en">Thermography</span><span data-l="es">Termografía</span></a><a href="#studies"><span data-l="en">Electrical studies</span><span data-l="es">Estudios eléctricos</span></a><a href="#grounding"><span data-l="en">Grounding</span><span data-l="es">Puesta a tierra</span></a><a href="#structures"><span data-l="en">Metal structures</span><span data-l="es">Estructuras metálicas</span></a><a href="#ppe"><span data-l="en">PPE rental</span><span data-l="es">Alquiler de EPP</span></a><a href="#training"><span data-l="en">Training</span><span data-l="es">Capacitaciones</span></a></div>
       <div><h4><span data-l="en">Contact</span><span data-l="es">Contacto</span></h4><p style="font-family:var(--mono);font-size:.86rem;line-height:2;color:var(--head)">servicios@ayahrcorp.com<br>+51 948 984 301<br>+51 977 324 379<br>+51 970 002 928</p><p style="font-size:.86rem;margin-top:8px">Calle Guayabas N.° 382, Urb. Los Norteños, Los Olivos, Lima</p><div class="socials f-soc"><a href="https://www.facebook.com/profile.php?id=61594067754145" target="_blank" rel="noopener" aria-label="Facebook"><svg><use href="#i-fb"/></svg></a><a href="https://www.instagram.com/ayahrcorp" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a><a href="https://www.linkedin.com/in/ayahr-corp-s-a-c-574a22431/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg><use href="#i-in"/></svg></a></div></div>
     </div>
+    <div class="f-mega" aria-hidden="true"><span>AYAHR CORP</span><span class="f-fill">AYAHR CORP</span></div>
     <div class="f-bottom"><span>© 2026 AYAHR CORP S.A.C. <span data-l="en">All rights reserved.</span><span data-l="es">Todos los derechos reservados.</span></span><span>Compromiso · Calidad · Confiabilidad</span></div>
   </div>
 </footer>
@@ -1556,15 +1619,15 @@ function setLang(l,save){
   $('#burger').setAttribute('aria-label',document.body.classList.contains('menu-open')?T[L].close:T[L].menu);
   if(irState) irState.relabel();
   const out=$('#f-out'); if(out && !out.hidden) out.hidden=true;
-  if(save){try{localStorage.setItem('ayahr-lang',L)}catch(e){}}
+  if(save){try{localStorage.setItem('ayahr-lang-v2',L)}catch(e){}}
   document.dispatchEvent(new Event('langchange'));
 }
 let irState=null;
 (function initLang(){
   let l=null; const h=(location.hash||'').slice(1).toLowerCase();
   if(h==='es'||h==='en') l=h;
-  if(!l){try{l=localStorage.getItem('ayahr-lang')}catch(e){}}
-  if(!l){l=(navigator.language||'').toLowerCase().startsWith('es')?'es':'en'}
+  if(!l){try{l=localStorage.getItem('ayahr-lang-v2')}catch(e){}}
+  if(l!=='en'&&l!=='es') l='es';
   setLang(l,false);
 })();
 const lang=$('#lang'),langBtn=$('#lang-btn');
@@ -1743,6 +1806,52 @@ $('#qform').addEventListener('submit',e=>{e.preventDefault();const f=e.target,ou
   a2.href='mailto:servicios@ayahrcorp.com?subject='+encodeURIComponent(T[L].subj(svc))+'&body='+encodeURIComponent(msg);a2.querySelector('span').textContent=T[L].mail;
 });
 $('#f-name').addEventListener('input',()=>$('#fld-name').classList.remove('err'));
+
+/* ===================== v5 animation layer ===================== */
+/* scroll circuit rail */
+(function(){const f=$('#vrail-fill'),sp=$('#vrail-spark'),r=$('#vrail');let pend=false;
+  const run=()=>{pend=false;const h=root.scrollHeight-innerHeight,p=h>0?Math.min(1,scrollY/h):0;f.style.transform=`scaleY(${p.toFixed(4)})`;sp.style.top=(p*r.clientHeight).toFixed(1)+'px'};
+  addEventListener('scroll',()=>{if(!pend){pend=true;requestAnimationFrame(run)}},{passive:true});addEventListener('resize',run);run()})();
+
+/* spark trail following finger / mouse */
+(function(){const c=$('#trail'),g=c.getContext('2d');let W,H,ps=[],raf=0,last=0;
+  const size=()=>{W=innerWidth;H=innerHeight;c.width=W*dpr();c.height=H*dpr();g.setTransform(dpr(),0,0,dpr(),0,0)};size();addEventListener('resize',size);
+  const add=(x,y,n)=>{for(let k=0;k<n;k++)ps.push({x,y,vx:(Math.random()-.5)*1.6,vy:(Math.random()-.5)*1.6-.4,l:1,r:1+Math.random()*2.2});if(ps.length>140)ps.splice(0,ps.length-140);if(!raf)raf=requestAnimationFrame(loop)};
+  const loop=()=>{g.clearRect(0,0,W,H);ps.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=.03;p.l-=.035;if(p.l>0){g.fillStyle=`rgba(255,${180+(p.r*20|0)},40,${p.l})`;g.beginPath();g.arc(p.x,p.y,p.r*p.l+.3,0,7);g.fill()}});ps=ps.filter(p=>p.l>0);raf=ps.length?requestAnimationFrame(loop):0};
+  addEventListener('pointermove',e=>{const t=performance.now();if(t-last<16)return;last=t;if(e.pointerType==='mouse')add(e.clientX,e.clientY,2)},{passive:true});
+  addEventListener('touchmove',e=>{const t=performance.now();if(t-last<30)return;last=t;const tc=e.touches[0];add(tc.clientX,tc.clientY,2)},{passive:true});
+})();
+
+/* in-view classes: specialty border, equipment scan, ppe bob, footer mega fill */
+(function(){
+  const watch=(sel,cls,th)=>{const io=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle(cls,e.isIntersecting)),{threshold:th||0.25});$$(sel).forEach(el=>io.observe(el))};
+  watch('.sp','live',.35);watch('.eqc','scan',.4);watch('.ppe-rail','go',.2);
+  const fm=$('.f-mega');if(fm)new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){fm.classList.add('in');o.disconnect()}}),{threshold:.3}).observe(fm);
+})();
+
+/* specialty tiles 3D tilt (mouse) */
+if(FINE){$$('.sp,.eqc').forEach(el=>{el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transform=`perspective(800px) rotateY(${x*9}deg) rotateX(${-y*9}deg) translateY(-4px)`});el.addEventListener('pointerleave',()=>el.style.transform='')})}
+
+/* PPE rail gentle auto-scroll, pauses on touch */
+(function(){const r=$('.ppe-rail');if(!r)return;let vis=false,last=0;const mark=()=>last=Date.now();
+  ['pointerdown','touchstart','wheel'].forEach(ev=>r.addEventListener(ev,mark,{passive:true}));
+  new IntersectionObserver(es=>es.forEach(e=>vis=e.isIntersecting),{threshold:.2}).observe(r);
+  setInterval(()=>{if(!vis||!pageVisible||Date.now()-last<7000||$('#lb').classList.contains('open'))return;const card=r.querySelector('.ppe');const st=card.getBoundingClientRect().width+14;
+    if(r.scrollLeft>=r.scrollWidth-r.clientWidth-4)r.scrollTo({left:0,behavior:'smooth'});else r.scrollBy({left:st,behavior:'smooth'})},2800)})();
+
+/* project photos camera flash on reveal & filter */
+(function(){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const el=e.target;setTimeout(()=>{el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),800)},150+Math.random()*350);io.unobserve(el)}}),{threshold:.4});
+  $$('#masonry .gi').forEach(el=>io.observe(el));
+  $$('.pf').forEach(b=>b.addEventListener('click',()=>$$('#masonry .gi:not([hidden])').forEach((el,k)=>setTimeout(()=>{el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),800)},k*70))));})();
+
+/* contact: animated oscilloscope waves */
+(function(){const c=$('#cwave');if(!c)return;const g=c.getContext('2d');let W=0,H=0,vis=false,t=0;
+  const size=()=>{const r=c.getBoundingClientRect();W=r.width;H=r.height;c.width=Math.round(W*dpr());c.height=Math.round(H*dpr());g.setTransform(dpr(),0,0,dpr(),0,0)};
+  new IntersectionObserver(es=>es.forEach(e=>{vis=e.isIntersecting;if(vis)size()})).observe(c);addEventListener('resize',()=>vis&&size());
+  const loop=()=>{requestAnimationFrame(loop);if(!vis||!pageVisible||!W)return;t+=.018;g.clearRect(0,0,W,H);
+    [[.18,.55,1.6,'rgba(14,19,32,.18)'],[.12,.62,2.3,'rgba(14,19,32,.12)'],[.09,.7,3.1,'rgba(255,255,255,.5)']].forEach(([a,y,f,col],k)=>{g.strokeStyle=col;g.lineWidth=k===2?1.5:2;g.beginPath();
+      for(let x=0;x<=W;x+=4){const yy=H*y+Math.sin(x/W*Math.PI*2*f+t*(1+k*.4))*H*a*Math.sin(t*.5+k)+Math.sin(x/W*Math.PI*9+t*3)*4;x?g.lineTo(x,yy):g.moveTo(x,yy)}g.stroke()})};
+  requestAnimationFrame(loop)})();
 
 /* ===================== v3 animation layer ===================== */
 const loader=$('#loader');let loadDone=false;const afterLoad=[];
